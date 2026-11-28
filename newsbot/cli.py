@@ -6,9 +6,10 @@ import argparse
 import html
 import json
 import logging
+import random
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Any
 
 from . import collect, host, insights, linkpage, notify, optimizer
@@ -71,10 +72,29 @@ def write_heartbeat(moment: datetime) -> None:
     )
 
 
-def wait_until(target: datetime, early_minutes: int) -> None:
-    remaining = (target - datetime.now(TZ)).total_seconds()
+def wait_until(publish_at: datetime, cap_minutes: float) -> None:
+    remaining = (publish_at - datetime.now(TZ)).total_seconds()
     if remaining > 0:
-        time.sleep(min(remaining, (early_minutes + 1) * 60))
+        time.sleep(min(remaining, cap_minutes * 60))
+
+
+def jittered_publish_time(target: datetime, window: dict[str, Any]) -> datetime:
+    """Pick a real-random minute after the slot's nominal time.
+
+    Publishing at the exact same clock minute every day is an automation
+    fingerprint that Instagram penalizes (error 4 / subcode 2207051). A fresh
+    OS-entropy offset, bounded by the slot's late window, scatters each post
+    across an unpredictable minute instead.
+    """
+    low = float(window.get("jitter_min_minutes", 0))
+    high = min(
+        float(window.get("jitter_max_minutes", 0)),
+        float(window.get("late_minutes", 0)),
+    )
+    if high <= low:
+        return target
+    offset = random.SystemRandom().uniform(low, high)
+    return target + timedelta(minutes=offset)
 
 
 def _handle_failure(
@@ -170,7 +190,10 @@ def cmd_run(args: argparse.Namespace) -> int:
         stage = "publish"
         publisher = InstagramPublisher(settings)
         publisher.check_quota()
-        wait_until(target, int(window["early_minutes"]))
+        publish_at = jittered_publish_time(target, window)
+        log.info("Randomized publish time for %s: %s (slot time %s)", slot.id, to_iso(publish_at), to_iso(target))
+        cap = float(window["early_minutes"]) + float(window["late_minutes"]) + 5.0
+        wait_until(publish_at, cap)
         result = publisher.publish_post(urls, plan.caption, plan.alt_texts, state, date_iso, slot.id)
     except NoContent as exc:
         # A quiet news day is not a breakage: skip the slot without counting it
