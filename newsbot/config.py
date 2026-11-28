@@ -233,6 +233,8 @@ def load_schedule() -> dict[str, Any]:
     window = data.setdefault("window", {})
     window.setdefault("early_minutes", 40)
     window.setdefault("late_minutes", 90)
+    window.setdefault("jitter_min_minutes", 2)
+    window.setdefault("jitter_max_minutes", 63)
     return data
 
 
