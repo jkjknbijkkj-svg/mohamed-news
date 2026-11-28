@@ -2,7 +2,9 @@
   "timezone": "Africa/Algiers",
   "window": {
     "early_minutes": 40,
-    "late_minutes": 90
+    "late_minutes": 90,
+    "jitter_min_minutes": 2,
+    "jitter_max_minutes": 63
   },
   "slots": [
     {"id": "s0800", "time": "08:00", "category": "ai", "format": "single", "days": [0, 1, 2, 3, 4, 5, 6], "reassignable": true},
