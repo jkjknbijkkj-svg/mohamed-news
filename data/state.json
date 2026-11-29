@@ -10,12 +10,14 @@
       "date": "2026-11-22",
       "followers": 2,
       "posts_measured": 0
+    },
+    {
+      "date": "2026-11-29",
+      "followers": 3,
+      "posts_measured": 0
     }
   ],
   "llm_usage": {
-    "2026-11-20": {
-      "gemini-3.6-flash": 1
-    },
     "2026-11-21": {
       "gemini-3.6-flash": 10
     },
