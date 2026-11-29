@@ -82,7 +82,7 @@
     {"id": "mit-news-ai", "name": "MIT News", "category": "ai", "type": "rss", "url": "https://news.mit.edu/rss/topic/artificial-intelligence2", "official": false, "tier": 1, "domain": "news.mit.edu"},
     {"id": "bair-berkeley", "name": "Berkeley AI Research", "category": "ai", "type": "rss", "url": "https://bair.berkeley.edu/blog/feed.xml", "official": true, "tier": 2, "domain": "bair.berkeley.edu"},
     {"id": "ieee-spectrum-ai", "name": "IEEE Spectrum", "category": "ai", "type": "rss", "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", "official": false, "tier": 2, "domain": "spectrum.ieee.org"},
-    {"id": "venturebeat-ai", "name": "VentureBeat", "category": "ai", "also_categories": ["companies"], "type": "rss", "url": "https://venturebeat.com/category/ai/feed/", "official": false, "tier": 2, "domain": "venturebeat.com"},
+    {"id": "venturebeat-ai", "name": "VentureBeat", "category": "ai", "also_categories": ["companies"], "type": "rss", "url": "https://venturebeat.com/feed/", "official": false, "tier": 2, "domain": "venturebeat.com"},
     {"id": "the-decoder", "name": "The Decoder", "category": "ai", "type": "rss", "url": "https://the-decoder.com/feed/", "official": false, "tier": 2, "domain": "the-decoder.com"},
     {"id": "marktechpost", "name": "MarkTechPost", "category": "ai", "type": "rss", "url": "https://www.marktechpost.com/feed/", "official": false, "tier": 3, "domain": "marktechpost.com"},
     {"id": "techcrunch-ai", "name": "TechCrunch", "category": "ai", "type": "rss", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "official": false, "tier": 2, "domain": "techcrunch.com"},
@@ -105,8 +105,6 @@
     {"id": "retail-dive", "name": "Retail Dive", "category": "ecommerce", "type": "rss", "url": "https://www.retaildive.com/feeds/news/", "official": false, "tier": 2, "domain": "retaildive.com"},
     {"id": "digital-commerce-360", "name": "Digital Commerce 360", "category": "ecommerce", "type": "rss", "url": "https://www.digitalcommerce360.com/feed/", "official": false, "tier": 2, "domain": "digitalcommerce360.com"},
     {"id": "modern-retail", "name": "Modern Retail", "category": "ecommerce", "type": "rss", "url": "https://www.modernretail.co/feed/", "official": false, "tier": 2, "domain": "modernretail.co"},
-    {"id": "shopify-blog", "name": "Shopify", "category": "ecommerce", "also_categories": ["companies"], "type": "rss", "url": "https://www.shopify.com/blog.atom", "official": true, "tier": 2, "domain": "shopify.com"},
-    {"id": "bigcommerce-blog", "name": "BigCommerce", "category": "ecommerce", "type": "rss", "url": "https://www.bigcommerce.com/blog/feed/", "official": true, "tier": 3, "domain": "bigcommerce.com"},
     {"id": "pymnts", "name": "PYMNTS", "category": "ecommerce", "also_categories": ["companies"], "type": "rss", "url": "https://www.pymnts.com/feed/", "official": false, "tier": 3, "domain": "pymnts.com"}
   ]
 }
