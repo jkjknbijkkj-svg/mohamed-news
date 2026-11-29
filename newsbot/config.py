@@ -187,6 +187,8 @@ def load_sources() -> dict[str, Any]:
         seen_ids.add(src["id"])
         if src["category"] not in VALID_CATEGORIES:
             raise ConfigError(f"Bad category in source {src['id']}")
+        if src["type"] == "gdelt" and not src.get("query"):
+            raise ConfigError(f"GDELT source {src['id']} is missing 'query'")
         src.setdefault("official", False)
         src.setdefault("tier", 3)
         src.setdefault("aliases", [])

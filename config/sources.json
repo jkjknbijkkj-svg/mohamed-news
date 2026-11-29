@@ -70,6 +70,7 @@
     }
   ],
   "sources": [
+    {"id": "gdelt-ai", "name": "GDELT", "category": "ai", "also_categories": ["companies"], "type": "gdelt", "url": "https://api.gdeltproject.org/api/v2/doc/doc", "query": "(OpenAI OR Anthropic OR \"artificial intelligence\" OR \"AI model\" OR \"large language model\" OR chatbot OR Nvidia OR \"AI chip\") sourcelang:english", "timespan": "2d", "official": false, "tier": 3, "domain": "gdeltproject.org"},
     {"id": "openai-news", "name": "OpenAI", "category": "ai", "also_categories": ["companies"], "type": "rss", "url": "https://openai.com/news/rss.xml", "official": true, "tier": 1, "domain": "openai.com"},
     {"id": "deepmind", "name": "Google DeepMind", "category": "ai", "also_categories": ["companies"], "type": "rss", "url": "https://deepmind.google/blog/rss.xml", "official": true, "tier": 1, "domain": "deepmind.google", "aliases": ["blog.google"]},
     {"id": "google-ai", "name": "Google", "category": "ai", "also_categories": ["companies"], "type": "rss", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/", "official": true, "tier": 1, "domain": "blog.google"},
@@ -87,6 +88,7 @@
     {"id": "marktechpost", "name": "MarkTechPost", "category": "ai", "type": "rss", "url": "https://www.marktechpost.com/feed/", "official": false, "tier": 3, "domain": "marktechpost.com"},
     {"id": "techcrunch-ai", "name": "TechCrunch", "category": "ai", "type": "rss", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "official": false, "tier": 2, "domain": "techcrunch.com"},
     {"id": "ars-ai", "name": "Ars Technica", "category": "ai", "type": "rss", "url": "https://arstechnica.com/ai/feed/", "official": false, "tier": 2, "domain": "arstechnica.com"},
+    {"id": "gdelt-companies", "name": "GDELT", "category": "companies", "type": "gdelt", "url": "https://api.gdeltproject.org/api/v2/doc/doc", "query": "(\"Silicon Valley\" OR \"tech startup\" OR Nasdaq OR \"tech earnings\" OR IPO OR \"tech layoffs\" OR acquisition) sourcelang:english", "timespan": "2d", "official": false, "tier": 3, "domain": "gdeltproject.org"},
     {"id": "techcrunch", "name": "TechCrunch", "category": "companies", "type": "rss", "url": "https://techcrunch.com/feed/", "official": false, "tier": 2, "domain": "techcrunch.com"},
     {"id": "theverge", "name": "The Verge", "category": "companies", "type": "rss", "url": "https://www.theverge.com/rss/index.xml", "official": false, "tier": 2, "domain": "theverge.com"},
     {"id": "ars-all", "name": "Ars Technica", "category": "companies", "type": "rss", "url": "https://feeds.arstechnica.com/arstechnica/index", "official": false, "tier": 2, "domain": "arstechnica.com"},
@@ -98,6 +100,7 @@
     {"id": "bbc-tech", "name": "BBC", "category": "companies", "type": "rss", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "official": false, "tier": 1, "domain": "bbc.com", "aliases": ["bbc.co.uk"]},
     {"id": "cnbc-tech", "name": "CNBC", "category": "companies", "type": "rss", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910", "official": false, "tier": 1, "domain": "cnbc.com"},
     {"id": "tnw", "name": "The Next Web", "category": "companies", "type": "rss", "url": "https://thenextweb.com/feed", "official": false, "tier": 3, "domain": "thenextweb.com"},
+    {"id": "gdelt-ecommerce", "name": "GDELT", "category": "ecommerce", "type": "gdelt", "url": "https://api.gdeltproject.org/api/v2/doc/doc", "query": "(ecommerce OR \"e-commerce\" OR Shopify OR \"online retail\" OR marketplace OR \"Amazon seller\") sourcelang:english", "timespan": "2d", "official": false, "tier": 3, "domain": "gdeltproject.org"},
     {"id": "practical-ecommerce", "name": "Practical Ecommerce", "category": "ecommerce", "type": "rss", "url": "https://www.practicalecommerce.com/feed", "official": false, "tier": 3, "domain": "practicalecommerce.com"},
     {"id": "ecommerce-times", "name": "E-Commerce Times", "category": "ecommerce", "type": "rss", "url": "https://www.ecommercetimes.com/rss-feed", "official": false, "tier": 3, "domain": "ecommercetimes.com"},
     {"id": "ecommerce-news-eu", "name": "Ecommerce News Europe", "category": "ecommerce", "type": "rss", "url": "https://ecommercenews.eu/feed", "official": false, "tier": 3, "domain": "ecommercenews.eu"},

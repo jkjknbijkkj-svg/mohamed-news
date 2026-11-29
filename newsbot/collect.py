@@ -124,13 +124,92 @@ def fetch_feed(
     return items
 
 
+GDELT_API = "https://api.gdeltproject.org/api/v2/doc/doc"
+
+
+def _gdelt_datetime(value: str) -> datetime | None:
+    try:
+        return datetime.strptime(value, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+    except (ValueError, TypeError):
+        return None
+
+
+def fetch_gdelt(
+    session: requests.Session, source: dict[str, Any], limits: dict[str, Any]
+) -> list[Item]:
+    """Fetch a keyless, multi-outlet feed from the GDELT DOC 2.0 API.
+
+    Unlike an RSS source, GDELT aggregates many outlets, so each article keeps
+    its real domain (attribution and the diversity governor both work per real
+    outlet). The query in the source config keeps results on-niche.
+    """
+    params = {
+        "query": source["query"],
+        "mode": "artlist",
+        "format": "json",
+        "maxrecords": int(limits["max_items_per_feed"]),
+        "sort": "datedesc",
+        "timespan": source.get("timespan", "2d"),
+    }
+    response = None
+    for attempt in range(3):
+        response = session.get(
+            GDELT_API,
+            params=params,
+            timeout=limits["timeout_seconds"],
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        )
+        if response.status_code == 429 and attempt < 2:
+            time.sleep(10 * (attempt + 1))  # GDELT throttles; back off and retry
+            continue
+        break
+    response.raise_for_status()
+    body = response.text.strip()
+    if not body:
+        return []
+    try:
+        payload = response.json()
+    except ValueError as exc:
+        raise ValueError("GDELT returned non-JSON (rate limit or bad query)") from exc
+    articles = payload.get("articles") or []
+    categories = [source["category"], *source["also_categories"]]
+    items: list[Item] = []
+    for article in articles:
+        title = strip_html(article.get("title", ""))
+        link = (article.get("url") or "").strip()
+        published = _gdelt_datetime(article.get("seendate", ""))
+        if not title or not link or published is None:
+            continue
+        domain = host_of(link)
+        if not domain:
+            continue
+        items.append(
+            Item(
+                source_id=source["id"],
+                source_name=domain,
+                domain=domain,
+                tier=int(source["tier"]),
+                official=False,
+                categories=list(categories),
+                title=title,
+                url=normalize_url(link),
+                published=published,
+                summary="",
+            )
+        )
+    return items
+
+
 def fetch_all(sources_cfg: dict[str, Any]) -> tuple[list[Item], list[dict[str, Any]]]:
     session = requests.Session()
     items: list[Item] = []
     health: list[dict[str, Any]] = []
     for source in sources_cfg["sources"]:
         try:
-            fetched = fetch_feed(session, source, sources_cfg["limits"])
+            if source.get("type") == "gdelt":
+                fetched = fetch_gdelt(session, source, sources_cfg["limits"])
+            else:
+                fetched = fetch_feed(session, source, sources_cfg["limits"])
             items.extend(fetched)
             health.append(
                 {"id": source["id"], "ok": True, "count": len(fetched), "error": ""}
@@ -144,7 +223,9 @@ def fetch_all(sources_cfg: dict[str, Any]) -> tuple[list[Item], list[dict[str, A
                     "error": redact(str(exc))[:200],
                 }
             )
-        time.sleep(0.4)
+        # GDELT rate-limits aggressively (~1 request every few seconds); other
+        # feeds only need light politeness.
+        time.sleep(5.0 if source.get("type") == "gdelt" else 0.4)
     return items, health
 
 
