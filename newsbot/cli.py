@@ -24,7 +24,7 @@ from .config import (
 from .igtoken import TokenError, maybe_refresh, validate_token
 from .llm import LLMClient
 from .pipeline import NoContent, build_plan
-from .publish import InstagramPublisher
+from .publish import InstagramPublisher, RateLimitError
 from .render import Renderer
 from .slots import category_for, load_slots, resolve_slot, scheduled_at, slot_by_id
 from .state import (
@@ -182,6 +182,20 @@ def cmd_run(args: argparse.Namespace) -> int:
         notify.send(
             settings,
             f"ℹ️ <b>تخطّي موعد</b> {slot.id} ({date_iso}): لا يوجد محتوى مناسب.\n"
+            f"السبب: {html.escape(message)}",
+        )
+        return 0
+    except RateLimitError as exc:
+        # Instagram throttled the app — a transient condition, not a breakage.
+        # Skip this slot without counting it towards the automatic pause so a
+        # temporary throttle never becomes a permanent stop.
+        message = redact(str(exc))[:400]
+        log.warning("Slot %s deferred, Instagram rate limit: %s", slot.id, message)
+        if dry:
+            return 1
+        notify.send(
+            settings,
+            f"⏳ <b>تأجيل موعد</b> {slot.id} ({date_iso}): حدّ طلبات إنستغرام المؤقت.\n"
             f"السبب: {html.escape(message)}",
         )
         return 0

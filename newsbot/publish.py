@@ -16,6 +16,11 @@ log = logging.getLogger(__name__)
 
 OPTIONAL_FIELDS = ("is_ai_generated", "alt_text")
 
+# Graph API error codes / subcodes that mean "the app is throttled, try later"
+# rather than a real breakage. These must never count towards the automatic pause.
+RATE_LIMIT_CODES = {4, 17, 32, 613}
+RATE_LIMIT_SUBCODES = {2207051}
+
 
 class PublishError(Exception):
     """Publishing or API call failed."""
@@ -23,6 +28,10 @@ class PublishError(Exception):
 
 class QuotaError(PublishError):
     """The daily publishing quota is exhausted."""
+
+
+class RateLimitError(PublishError):
+    """Instagram throttled the app (transient); not a hard failure."""
 
 
 class InstagramPublisher:
@@ -66,13 +75,17 @@ class InstagramPublisher:
                 body = {}
             if response.status_code >= 400 or "error" in body:
                 error = body.get("error", {})
-                raise PublishError(
-                    redact(
-                        f"HTTP {response.status_code} code={error.get('code')} "
-                        f"sub={error.get('error_subcode')}: "
-                        f"{error.get('message', response.text[:200])}"
-                    )[:400]
-                )
+                message = redact(
+                    f"HTTP {response.status_code} code={error.get('code')} "
+                    f"sub={error.get('error_subcode')}: "
+                    f"{error.get('message', response.text[:200])}"
+                )[:400]
+                if (
+                    error.get("code") in RATE_LIMIT_CODES
+                    or error.get("error_subcode") in RATE_LIMIT_SUBCODES
+                ):
+                    raise RateLimitError(message)
+                raise PublishError(message)
             return body
         raise PublishError("request failed")
 
@@ -125,7 +138,7 @@ class InstagramPublisher:
                 return
             if status in {"ERROR", "EXPIRED"}:
                 raise PublishError(f"container {container_id} status {status}")
-            time.sleep(5)
+            time.sleep(15)
         raise PublishError(f"container {container_id} not ready, last status {status}")
 
     def _create_carousel(self, image_urls: list[str], caption: str, alt_texts: list[str]) -> str:
@@ -165,7 +178,7 @@ class InstagramPublisher:
             else:
                 try:
                     creation_id = self._create_carousel(image_urls, caption, alt_texts)
-                except QuotaError:
+                except (QuotaError, RateLimitError):
                     raise
                 except PublishError as exc:
                     # Better a single-image post on time than no post at all.
