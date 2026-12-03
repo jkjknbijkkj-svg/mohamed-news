@@ -77,6 +77,32 @@ def wait_until(target: datetime, early_minutes: int) -> None:
         time.sleep(min(remaining, (early_minutes + 1) * 60))
 
 
+def _resume_if_cleared(settings: Settings, state: State) -> None:
+    """Reset the failure streak after an operator clears data/PAUSED.
+
+    is_paused() is already False by the time this runs, so reaching here with
+    the counter still at or above the limit means the pause file was deleted by
+    hand to resume. Without this, consecutive_failures stays maxed out and the
+    very next failure trips the auto-pause again at once. We reset the streak,
+    persist it in one commit (so this does not fire on every deferred slot) and
+    tell the operator the bot is live again.
+    """
+    if state.consecutive_failures < MAX_FAILURES_BEFORE_PAUSE:
+        return
+    log.info("Resumed after a pause; resetting the failure counter to 0.")
+    state.register_success()
+    state.save()
+    try:
+        host.git_commit_push(["data"], "state: resume, reset failure counter")
+    except Exception as exc:  # noqa: BLE001
+        log.error("Could not commit resume state: %s", redact(str(exc)))
+    notify.send(
+        settings,
+        "▶️ <b>استئناف النشر</b>\n"
+        "حُذف ملف الإيقاف وصُفِّر عدّاد الإخفاقات؛ البوت يعمل من جديد.",
+    )
+
+
 def _handle_failure(
     settings: Settings,
     state: State,
@@ -90,7 +116,7 @@ def _handle_failure(
     log.error("Failure at stage '%s': %s", stage, message)
     if dry:
         return 1
-    failures = state.register_failure()
+    failures = state.register_failure(stage, message)
     state.save()
     notify.send(
         settings,
@@ -128,6 +154,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         log.error("Posting is paused: data/PAUSED exists. Delete it to resume.")
         return 0
     state = State.load()
+    if not dry:
+        _resume_if_cleared(settings, state)
     slots, window = load_slots()
     now_local = datetime.now(TZ)
     if args.slot == "auto":
