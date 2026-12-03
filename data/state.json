@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "insights": [
     {
       "date": "2026-11-15",
@@ -17,7 +17,12 @@
       "posts_measured": 0
     }
   ],
-  "last_failure": null,
+  "last_failure": {
+    "count": 1,
+    "message": "LLMUnavailable: gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "stage": "content",
+    "time": "2026-12-03T21:29:32Z"
+  },
   "llm_usage": {
     "2026-11-21": {
       "gemini-3.6-flash": 10
