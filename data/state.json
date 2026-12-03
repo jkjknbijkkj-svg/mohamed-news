@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 4,
+  "consecutive_failures": 0,
   "insights": [
     {
       "date": "2026-11-15",
@@ -17,6 +17,7 @@
       "posts_measured": 0
     }
   ],
+  "last_failure": null,
   "llm_usage": {
     "2026-11-21": {
       "gemini-3.6-flash": 10
