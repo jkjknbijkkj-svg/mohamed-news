@@ -42,6 +42,7 @@ def _default_state() -> dict[str, Any]:
         "seen_urls": {},
         "posted_repos": {},
         "consecutive_failures": 0,
+        "last_failure": None,
         "token": {
             "issued_at": None,
             "last_refresh": None,
@@ -149,12 +150,21 @@ class State:
     def consecutive_failures(self) -> int:
         return int(self.data["consecutive_failures"])
 
-    def register_failure(self) -> int:
+    def register_failure(
+        self, stage: str | None = None, message: str | None = None
+    ) -> int:
         self.data["consecutive_failures"] = self.consecutive_failures + 1
+        self.data["last_failure"] = {
+            "time": to_iso(now_utc()),
+            "stage": stage,
+            "message": message,
+            "count": self.consecutive_failures,
+        }
         return self.consecutive_failures
 
     def register_success(self) -> None:
         self.data["consecutive_failures"] = 0
+        self.data["last_failure"] = None
 
     # ----- LLM usage budget -----------------------------------------------
 
