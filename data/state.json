@@ -24,9 +24,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-11-22": {
-      "gemini-3.6-flash": 2
-    },
     "2026-11-23": {
       "gemini-3.6-flash": 6
     },
@@ -43,6 +40,9 @@
       "gemini-3.6-flash": 1
     },
     "2026-12-07": {
+      "gemini-3.6-flash": 1
+    },
+    "2026-12-09": {
       "gemini-3.6-flash": 1
     }
   },
@@ -559,6 +559,27 @@
       "summary": "توفر منصة AWS أداة Amazon Bedrock AgentCore Gateway لتوحيد عملية المصادقة لوكلاء الذكاء الاصطناعي عند التعامل مع خدمات متعددة. وتدير الأداة الاعتمادات وتجديد الرموز تلقائياً دون الحاجة إلى التعامل المباشر معها من قبل الوكيل. وتعتمد الأداة على معيار MCP وتدعم ثلاث استراتيجيات رئيسية للمصادقة تتضمن OAuth و IAM.",
       "timestamp": "2026-12-08T07:00:09Z",
       "title": "Unify multi-service authentication for AI agents with AgentCore Gateway"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-10",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "تكنولوجيا",
+        "برمجة",
+        "تقنية"
+      ],
+      "headline": "Google تتيح لمشتركي Google AI Ultra تشغيل نماذج Gemini في أدوات البرمجة",
+      "ig_media_id": "17981280591179331",
+      "permalink": "https://www.instagram.com/p/DgwkTQuF-eD/",
+      "slot": "s0800",
+      "source_name": "Google",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
+      ],
+      "summary": "بدأت شركة Google تجربة جديدة تسمح لمشتركي خطة Google AI Ultra الشخصية بربط حساباتهم بأدوات وكلاء البرمجة من أطراف خارجية. تمنح هذه الخطوة المستخدمين رصيدًا شهريًا منفصلاً لاستخدام نماذج Gemini 4 دون التأثير على حدود الاستخدام في Google Antigravity. تشمل الأدوات المدعومة تطبيقات مثل Amp و OpenCode و Pi حتى 9 يناير 2027.",
+      "timestamp": "2026-12-10T07:00:10Z",
+      "title": "Try your Google AI Ultra plan in eligible coding agents"
     }
   ],
   "seen_urls": {
@@ -568,6 +589,7 @@
     "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick": "2026-11-22T07:48:32Z",
     "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together": "2026-11-21T17:19:03Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade": "2026-11-13T17:24:36Z",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": "2026-11-23T17:30:43Z",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-26T17:32:10Z",
