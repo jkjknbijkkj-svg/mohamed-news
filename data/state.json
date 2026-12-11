@@ -43,7 +43,7 @@
       "gemini-3.6-flash": 1
     },
     "2026-12-11": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -601,6 +601,27 @@
       "summary": "أعلنت AWS عن حل جديد لبناء وكلاء صوتيين تفاعليين يعتمدون على نموذج Amazon Nova 2.5 Sonic وتقنية WebRTC. تساهم خدمة Amazon IVS في إدارة البنية التحتية لتوفير نقل صوتي بزمن تأخير يصل إلى 80 ميلي ثانية. يساعد هذا النظام على معالجة انقطاع الاتصال والتعامل مع مقاطعة المستخدم للحديث بشكل فوري.",
       "timestamp": "2026-12-11T08:14:36Z",
       "title": "Build conversational voice agents on WebRTC with Amazon IVS"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-11",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "أمن_المعلومات",
+        "تكنولوجيا",
+        "برمجة"
+      ],
+      "headline": "موزيلا تستعين بنموذج GPT-6 Cyber لاكتشاف 146 ثغرة أمنية في متصفح Firefox",
+      "ig_media_id": "18132877441852660",
+      "permalink": "https://www.instagram.com/p/Dg0awiADw1v/",
+      "slot": "weekly",
+      "source_name": "OpenAI",
+      "source_urls": [
+        "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ],
+      "summary": "تمكنت Mozilla من رصد 146 ثغرة في كود Firefox خلال نحو ثلاثة أسابيع باستخدام GPT-6 Cyber، بينها 17 ثغرة عالية الخطورة. واعتمدت الشركة على نظام آلي يحلل البرمجيات ويوفر حلولاً مقترحة ليراجعها المهندسون قبل اعتمادها. وساعد هذا التعاون مع OpenAI في رفع معدل اكتشاف الثغرات وإصلاحها بنحو ثمانية أضعاف مقارنة بعام 2025.",
+      "timestamp": "2026-12-11T18:53:48Z",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     }
   ],
   "seen_urls": {
@@ -625,6 +646,7 @@
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/perplexity-and-intelligence": "2026-11-23T08:08:56Z",
     "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature": "2026-11-14T07:47:06Z",
     "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": "2026-11-21T11:49:05Z",
