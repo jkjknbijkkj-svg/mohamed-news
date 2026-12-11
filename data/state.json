@@ -24,9 +24,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-11-23": {
-      "gemini-3.6-flash": 6
-    },
     "2026-11-24": {
       "gemini-3.6-flash": 2
     },
@@ -43,6 +40,9 @@
       "gemini-3.6-flash": 1
     },
     "2026-12-09": {
+      "gemini-3.6-flash": 1
+    },
+    "2026-12-11": {
       "gemini-3.6-flash": 1
     }
   },
@@ -580,10 +580,32 @@
       "summary": "بدأت شركة Google تجربة جديدة تسمح لمشتركي خطة Google AI Ultra الشخصية بربط حساباتهم بأدوات وكلاء البرمجة من أطراف خارجية. تمنح هذه الخطوة المستخدمين رصيدًا شهريًا منفصلاً لاستخدام نماذج Gemini 4 دون التأثير على حدود الاستخدام في Google Antigravity. تشمل الأدوات المدعومة تطبيقات مثل Amp و OpenCode و Pi حتى 9 يناير 2027.",
       "timestamp": "2026-12-10T07:00:10Z",
       "title": "Try your Google AI Ultra plan in eligible coding agents"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-11",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "تقنية_السحاب",
+        "وكلاء_صوتيين",
+        "حوسبة_سحابية"
+      ],
+      "headline": "تطوير وكلاء صوتيين تفاعليين باستخدام Amazon IVS و WebRTC عبر AWS",
+      "ig_media_id": "18111655772203591",
+      "permalink": "https://www.instagram.com/p/DgzRmuDn2ry/",
+      "slot": "s0800",
+      "source_name": "AWS",
+      "source_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs"
+      ],
+      "summary": "أعلنت AWS عن حل جديد لبناء وكلاء صوتيين تفاعليين يعتمدون على نموذج Amazon Nova 2.5 Sonic وتقنية WebRTC. تساهم خدمة Amazon IVS في إدارة البنية التحتية لتوفير نقل صوتي بزمن تأخير يصل إلى 80 ميلي ثانية. يساعد هذا النظام على معالجة انقطاع الاتصال والتعامل مع مقاطعة المستخدم للحديث بشكل فوري.",
+      "timestamp": "2026-12-11T08:14:36Z",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS"
     }
   ],
   "seen_urls": {
     "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks": "2026-11-21T07:48:30Z",
+    "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": "2026-11-22T11:46:00Z",
     "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls": "2026-11-25T08:00:59Z",
     "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick": "2026-11-22T07:48:32Z",
