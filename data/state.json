@@ -24,9 +24,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-11-24": {
-      "gemini-3.6-flash": 2
-    },
     "2026-11-25": {
       "gemini-3.6-flash": 7
     },
@@ -44,6 +41,9 @@
     },
     "2026-12-11": {
       "gemini-3.6-flash": 2
+    },
+    "2026-12-12": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -622,6 +622,31 @@
       "summary": "تمكنت Mozilla من رصد 146 ثغرة في كود Firefox خلال نحو ثلاثة أسابيع باستخدام GPT-6 Cyber، بينها 17 ثغرة عالية الخطورة. واعتمدت الشركة على نظام آلي يحلل البرمجيات ويوفر حلولاً مقترحة ليراجعها المهندسون قبل اعتمادها. وساعد هذا التعاون مع OpenAI في رفع معدل اكتشاف الثغرات وإصلاحها بنحو ثمانية أضعاف مقارنة بعام 2025.",
       "timestamp": "2026-12-11T18:53:48Z",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-12",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "الأمن_السيبراني",
+        "الأنظمة_المالية",
+        "التكنولوجيا"
+      ],
+      "headline": "تصاعد المخاوف حول السلامة المالية مع نمو التهديدات السيبرانية المدعومة بالذكاء الاصطناعي",
+      "ig_media_id": "18104757596416780",
+      "permalink": "https://www.instagram.com/p/Dg13wGNDFfN/",
+      "slot": "s0800",
+      "source_name": "wgcu.org",
+      "source_urls": [
+        "https://wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+        "https://wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+        "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+        "https://wnyc.org/npr/nx-s1-6076340",
+        "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts"
+      ],
+      "summary": "واجه ملايين المتعاملين انقطاعاً عن حساباتهم التقاعدية بعد إيقاف Principal Financial Group الوصول إلى نظامها لحماية البيانات عقب نشاط مشبوه. وأكدت الشركة عدم تضرر الحسابات، دون توضيح ما إذا كان الحادث مرتبطاً بهجوم سيبراني أو بالذكاء الاصطناعي. وحذر خبراء من أن تزايد التهديدات السيبرانية المدعومة بالذكاء الاصطناعي قد يرفع مخاطر تعطل الأنظمة المالية. كما أوصوا بالحفاظ على وثائق ورقية للحسابات وتوخي الحذر.",
+      "timestamp": "2026-12-12T08:26:25Z",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts"
     }
   ],
   "seen_urls": {
@@ -646,6 +671,8 @@
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
+    "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/perplexity-and-intelligence": "2026-11-23T08:08:56Z",
     "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature": "2026-11-14T07:47:06Z",
@@ -656,7 +683,10 @@
     "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls": "2026-11-26T12:06:39Z",
     "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia": "2026-11-26T12:06:39Z",
     "https://theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list": "2026-11-24T17:28:10Z",
-    "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo": "2026-11-24T08:00:48Z"
+    "https://wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo": "2026-11-24T08:00:48Z",
+    "https://wnyc.org/npr/nx-s1-6076340": "2026-12-12T08:26:25Z",
+    "https://wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z"
   },
   "token": {
     "issued_at": "2026-11-15T09:38:32Z",
