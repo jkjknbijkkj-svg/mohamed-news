@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "insights": [
     {
       "date": "2026-11-15",
@@ -22,16 +22,8 @@
       "posts_measured": 0
     }
   ],
-  "last_failure": {
-    "count": 1,
-    "message": "LLMUnavailable: gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-    "stage": "content",
-    "time": "2026-12-13T06:38:31Z"
-  },
+  "last_failure": null,
   "llm_usage": {
-    "2026-11-25": {
-      "gemini-3.6-flash": 7
-    },
     "2026-11-26": {
       "gemini-3.6-flash": 4
     },
@@ -48,6 +40,9 @@
       "gemini-3.6-flash": 2
     },
     "2026-12-12": {
+      "gemini-3.6-flash": 1
+    },
+    "2026-12-13": {
       "gemini-3.6-flash": 1
     }
   },
@@ -67,6 +62,7 @@
   },
   "posted_repos": {
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
+    "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
@@ -652,6 +648,28 @@
       "summary": "واجه ملايين المتعاملين انقطاعاً عن حساباتهم التقاعدية بعد إيقاف Principal Financial Group الوصول إلى نظامها لحماية البيانات عقب نشاط مشبوه. وأكدت الشركة عدم تضرر الحسابات، دون توضيح ما إذا كان الحادث مرتبطاً بهجوم سيبراني أو بالذكاء الاصطناعي. وحذر خبراء من أن تزايد التهديدات السيبرانية المدعومة بالذكاء الاصطناعي قد يرفع مخاطر تعطل الأنظمة المالية. كما أوصوا بالحفاظ على وثائق ورقية للحسابات وتوخي الحذر.",
       "timestamp": "2026-12-12T08:26:25Z",
       "title": "For nine days , millions of Americans have been locked out of their retirement accounts"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-13",
+      "hashtags": [
+        "تطوير_البرمجيات",
+        "أدوات_المطورين",
+        "مفتوح_المصدر",
+        "تحسين_الأداء"
+      ],
+      "headline": "أداة مفتوحة المصدر لتحليل الأوامر البرمجية البطيئة واختبار التعديلات الممكنة",
+      "ig_media_id": "18021370412988489",
+      "permalink": "https://www.instagram.com/p/Dg569XSjKpu/",
+      "repo": "EL4CTEO/fast-anything",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/EL4CTEO/fast-anything"
+      ],
+      "summary": "تقوم مكتبة Fast Anything بتحليل الأوامر البرمجية البطيئة واختبار التعديلات في نسخة خاصة. كما توضح الوقت الموفر واستهلاك الذاكرة وتدعم العمل مع وكلاء الذكاء الاصطناعي عبر CLI و MCP.",
+      "timestamp": "2026-12-13T22:11:40Z",
+      "title": "EL4CTEO/fast-anything"
     }
   ],
   "seen_urls": {
@@ -663,13 +681,12 @@
     "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together": "2026-11-21T17:19:03Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
-    "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade": "2026-11-13T17:24:36Z",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": "2026-11-23T17:30:43Z",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-26T17:32:10Z",
     "https://cnbc.com/2026/11/23/anthropic-nvidia-shares.html": "2026-11-24T08:00:48Z",
     "https://cnbc.com/2026/11/23/jim-cramer-nvidia-jensen-huang-ceo-return.html": "2026-11-24T08:00:48Z",
-    "https://deepmind.google/blog/introducing-gemini-4-hydrogen": "2026-11-12T23:46:52Z",
     "https://engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist": "2026-11-24T17:28:10Z",
+    "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
     "https://github.com/ccch1mneyyy/dsh-Go": "2026-11-23T20:27:40Z",
     "https://github.com/erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "https://github.com/mdiri-ai/SoduWork": "2026-11-24T20:24:15Z",
