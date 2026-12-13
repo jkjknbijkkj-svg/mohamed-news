@@ -1,0 +1,114 @@
+[
+ {
+  "id": "guardian-tech",
+  "name": "The Guardian",
+  "category": "companies",
+  "also_categories": [
+   "ai"
+  ],
+  "type": "rss",
+  "url": "https://www.theguardian.com/technology/rss",
+  "official": false,
+  "tier": 2,
+  "domain": "theguardian.com"
+ },
+ {
+  "id": "nyt-tech",
+  "name": "The New York Times",
+  "category": "companies",
+  "also_categories": [
+   "ai"
+  ],
+  "type": "rss",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+  "official": false,
+  "tier": 2,
+  "domain": "nytimes.com"
+ },
+ {
+  "id": "cnet",
+  "name": "CNET",
+  "category": "companies",
+  "type": "rss",
+  "url": "https://www.cnet.com/rss/news/",
+  "official": false,
+  "tier": 2,
+  "domain": "cnet.com"
+ },
+ {
+  "id": "zdnet",
+  "name": "ZDNET",
+  "category": "companies",
+  "also_categories": [
+   "ai"
+  ],
+  "type": "rss",
+  "url": "https://www.zdnet.com/news/rss.xml",
+  "official": false,
+  "tier": 2,
+  "domain": "zdnet.com"
+ },
+ {
+  "id": "siliconangle",
+  "name": "SiliconANGLE",
+  "category": "companies",
+  "also_categories": [
+   "ai"
+  ],
+  "type": "rss",
+  "url": "https://siliconangle.com/feed/",
+  "official": false,
+  "tier": 2,
+  "domain": "siliconangle.com"
+ },
+ {
+  "id": "mit-tech-review-ai",
+  "name": "MIT Technology Review",
+  "category": "ai",
+  "type": "rss",
+  "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+  "official": false,
+  "tier": 2,
+  "domain": "technologyreview.com"
+ },
+ {
+  "id": "ai-news",
+  "name": "AI News",
+  "category": "ai",
+  "type": "rss",
+  "url": "https://www.artificialintelligence-news.com/feed/",
+  "official": false,
+  "tier": 2,
+  "domain": "artificialintelligence-news.com"
+ },
+ {
+  "id": "chain-store-age",
+  "name": "Chain Store Age",
+  "category": "ecommerce",
+  "type": "rss",
+  "url": "https://www.chainstoreage.com/rss.xml",
+  "official": false,
+  "tier": 2,
+  "domain": "chainstoreage.com"
+ },
+ {
+  "id": "retail-touchpoints",
+  "name": "Retail TouchPoints",
+  "category": "ecommerce",
+  "type": "rss",
+  "url": "https://www.retailtouchpoints.com/feed",
+  "official": false,
+  "tier": 2,
+  "domain": "retailtouchpoints.com"
+ },
+ {
+  "id": "ecommercebytes",
+  "name": "EcommerceBytes",
+  "category": "ecommerce",
+  "type": "rss",
+  "url": "https://www.ecommercebytes.com/feed/",
+  "official": false,
+  "tier": 2,
+  "domain": "ecommercebytes.com"
+ }
+]
