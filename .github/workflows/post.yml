@@ -7,6 +7,10 @@ on:
     - cron: "35 16 * * *"
     - cron: "35 19 * * *"
     - cron: "35 17 * * 5"
+    # GitHub starts scheduled runs late or skips them under load (on 12-13 the
+    # 11:05 run never started). A check every 30 minutes through the day gives
+    # each slot several chances; a slot already posted is never posted twice.
+    - cron: "20,50 6-21 * * *"
   workflow_dispatch:
     inputs:
       slot:
