@@ -54,4 +54,4 @@ jobs:
         run: python -m playwright install --with-deps chromium || (sleep 30 && python -m playwright install --with-deps chromium)
 
       - name: Preview
-        run: python tmpprev/preview.py
+        run: PYTHONPATH=. python tmpprev/preview.py
