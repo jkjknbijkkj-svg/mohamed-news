@@ -33,9 +33,10 @@ CLOSING_SUB = (
     "أخبار الذكاء الاصطناعي والتجارة الإلكترونية والشركات ومستودعات GitHub، يوميًا وبالعربية."
 )
 
-LATIN_RUN = re.compile(
-    r"[A-Za-z0-9][A-Za-z0-9.\-+_/']*(?: [A-Za-z0-9][A-Za-z0-9.\-+_/']*)*"
-)
+# A Latin or number run. Separators (. , - /) count only between letters or
+# digits, so "2,800,080" stays one run and a full stop after "TSX-V" stays Arabic.
+_LATIN_WORD = r"[A-Za-z0-9](?:[A-Za-z0-9+_']|[.,\-/](?=[A-Za-z0-9]))*"
+LATIN_RUN = re.compile(_LATIN_WORD + r"(?: " + _LATIN_WORD + r")*")
 
 
 class TextTooLongError(Exception):

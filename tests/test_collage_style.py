@@ -52,3 +52,10 @@ def test_template_uses_gemini_art_or_its_own_drawing():
     assert "lone figure" in without and "<img" not in without
     assert '<span class="hot">جديد</span>' in without
     assert "<b>" not in without  # summary text is escaped
+
+
+def test_numbers_and_full_stops_keep_their_order():
+    out = str(latin_bdi("بقيمة 2,800,080 دولار من بورصة TSX-V."))
+    assert '<bdi dir="ltr">2,800,080</bdi>' in out
+    assert '<bdi dir="ltr">TSX-V</bdi>.' in out
+    assert '<bdi dir="ltr">C++</bdi>' in str(latin_bdi("لغة C++ مثلا"))
