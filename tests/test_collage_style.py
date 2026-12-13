@@ -12,17 +12,19 @@ class FakeState:
         self.data = {"published": published}
 
 
-def test_alternates_post_by_post():
+def test_rotates_post_by_post():
     assert next_news_style(FakeState([])) == "classic"
-    # Posts from before the new style have no "style" key: they count as classic.
+    # Posts from before the new styles have no "style" key: they count as classic.
     assert next_news_style(FakeState([{"category": "ai"}])) == "collage"
-    assert next_news_style(FakeState([{"category": "ai", "style": "collage"}])) == "classic"
     assert next_news_style(FakeState([{"category": "ai", "style": "classic"}])) == "collage"
+    assert next_news_style(FakeState([{"category": "ai", "style": "collage"}])) == "sky"
+    assert next_news_style(FakeState([{"category": "ai", "style": "sky"}])) == "classic"
+    assert next_news_style(FakeState([{"category": "ai", "style": "gone"}])) == "collage"
 
 
 def test_github_and_weekly_posts_do_not_break_the_rotation():
     published = [
-        {"category": "companies", "style": "collage"},
+        {"category": "companies", "style": "sky"},
         {"category": "github"},
         {"category": "weekly"},
     ]
@@ -76,3 +78,27 @@ def test_visual_choice():
     assert pick_visual("nonsense", "Nvidia unveils a new GPU", "companies") == "chip"
     assert pick_visual("", "Canada and India sign a trade agreement", "companies") == "deal"
     assert pick_visual("", "Quiet day", "ecommerce") == "cart"
+
+
+def _render_sky(visual="chip", art=""):
+    env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=select_autoescape(["html"]))
+    env.filters["bdi"] = latin_bdi
+    return env.get_template("news_sky.html").render(
+        font_css="", wordmark="محمد نيوز", handle="@mohamed.news", style=CATEGORY_STYLE["ai"],
+        headline="OpenAI تكشف عن نموذج جديد", summary="ملخص <b>قصير</b>",
+        source_name="The Verge", art=art, visual=visual,
+    )
+
+
+def test_sky_template_draws_the_story_in_the_profile_colours():
+    html = _render_sky("robot")
+    assert "#172457" in html and "#19b6c9" in html  # navy and teal from the profile picture
+    assert "#d0201b" not in html  # none of the collage red
+    assert '<bdi dir="ltr">OpenAI</bdi>' in html
+    assert "<b>" not in html
+    assert "<img" not in html
+    assert '<img src="data:image/jpeg;base64,AAAA"' in _render_sky("robot", "data:image/jpeg;base64,AAAA")
+
+
+def test_collage_keeps_its_own_colours():
+    assert "#d0201b" in _render("", "robot")

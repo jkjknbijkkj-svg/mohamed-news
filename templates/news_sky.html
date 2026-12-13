@@ -1,0 +1,120 @@
+<!doctype html>
+{% from "collage_motifs.html" import motif %}
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+{{ font_css|safe }}
+/* Colours from the account's profile picture: sky, clouds, navy pinstripe
+   suit, silver, a teal glow and gold glasses. */
+:root { --sky1: #3fb8e6; --sky2: #8dd6f2; --sky3: #c9edfa; --navy: #172457; --navy2: #0f1940;
+  --teal: #19b6c9; --gold: #d6b06a; --silver: #dcdcee; --mist: #cfd7f2; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: 'Cairo', sans-serif; color: var(--navy); }
+.poster { position: relative; width: 1080px; height: 1350px; overflow: hidden; direction: rtl;
+  background: linear-gradient(180deg, var(--sky1) 0%, var(--sky2) 52%, var(--sky3) 100%); }
+.layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+.art { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+.art img { position: absolute; left: 0; top: 0; width: 1080px; height: 760px; object-fit: cover; object-position: center 40%; display: block; }
+.art svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; display: block; }
+
+.text { position: absolute; z-index: 3; }
+.brand { top: 52px; right: 56px; height: 66px; padding: 0 30px 0 26px; border-radius: 33px;
+  background: var(--navy); color: #fff; font-size: 34px; font-weight: 900; display: flex; align-items: center; gap: 14px;
+  box-shadow: 0 8px 22px rgba(15,25,64,.25); }
+.brand::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(214,176,106,.25); }
+.badge { top: 52px; left: 56px; width: 66px; height: 66px; }
+
+.box { position: absolute; z-index: 2; left: 40px; right: 40px; top: 700px; height: 525px; border-radius: 52px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, transparent 2px 28px),
+    linear-gradient(160deg, #22336f 0%, var(--navy) 45%, var(--navy2) 100%);
+  box-shadow: 0 24px 50px rgba(15,25,64,.35); }
+.tail { position: absolute; z-index: 2; left: 40px; top: 1150px; width: 120px; height: 118px; }
+.tag { top: 668px; right: 92px; height: 60px; padding: 0 30px; border-radius: 30px; background: var(--teal);
+  color: #fff; font-size: 27px; font-weight: 800; display: flex; align-items: center;
+  box-shadow: 0 8px 20px rgba(25,182,201,.35); }
+.goldbar { top: 760px; right: 96px; width: 84px; height: 8px; border-radius: 4px; background: var(--gold); }
+.headline { top: 786px; right: 96px; left: 96px; height: 196px; color: #fff; font-weight: 900; line-height: 1.24;
+  overflow: hidden; letter-spacing: -.4px; }
+.summary { top: 994px; right: 96px; left: 96px; height: 196px; color: var(--mist); font-weight: 600; line-height: 1.5; overflow: hidden; }
+.footer { top: 1268px; right: 72px; left: 200px; height: 52px; display: flex; align-items: center; justify-content: space-between;
+  font-size: 25px; font-weight: 700; color: var(--navy); }
+.footer .src { display: flex; align-items: center; gap: 12px; }
+.footer .src::before { content: ""; width: 0; height: 0; border-top: 9px solid transparent; border-bottom: 9px solid transparent;
+  border-right: 14px solid var(--teal); }
+.footer .handle { color: var(--navy); font-weight: 800; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <filter id="cloud" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+      <filter id="lift" x="-20%" y="-20%" width="140%" height="150%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b"/>
+        <feOffset in="b" dx="0" dy="18" result="o"/>
+        <feFlood flood-color="#0f1940" flood-opacity=".28"/>
+        <feComposite in2="o" operator="in" result="s"/>
+        <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <radialGradient id="halo" cx="42%" cy="36%" r="70%">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e4e3f3"/><stop offset="1" stop-color="#b9bbd9"/>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <div class="art">
+    <svg viewBox="0 0 1080 1350" aria-hidden="true">
+      <!-- clouds -->
+      <g fill="#ffffff" filter="url(#cloud)" opacity=".92">
+        <ellipse cx="900" cy="230" rx="150" ry="52"/><ellipse cx="840" cy="200" rx="90" ry="62"/><ellipse cx="960" cy="205" rx="80" ry="48"/>
+        <ellipse cx="120" cy="560" rx="170" ry="54"/><ellipse cx="190" cy="525" rx="96" ry="64"/><ellipse cx="60" cy="535" rx="70" ry="42"/>
+        <ellipse cx="980" cy="610" rx="110" ry="38"/>
+      </g>
+      {% if not art %}
+      <!-- the story's subject on a silver disc with a teal and a gold ring -->
+      <circle cx="540" cy="395" r="262" fill="none" stroke="#d6b06a" stroke-width="5" opacity=".9"/>
+      <circle cx="540" cy="395" r="240" fill="url(#halo)" filter="url(#lift)"/>
+      <circle cx="540" cy="395" r="240" fill="none" stroke="#19b6c9" stroke-width="7" stroke-dasharray="40 18" opacity=".85"/>
+      <g filter="url(#lift)" transform="translate(540,400) scale(1.12)">{{ motif(visual, K="#172457", R="#19b6c9", G="#c9cbe3", D="#8e95bb", W="#ffffff") }}</g>
+      {% endif %}
+    </svg>
+    {% if art %}<img src="{{ art }}" alt="">{% endif %}
+  </div>
+
+  <!-- rounded navy box with a speech-bubble tail, like the chosen design -->
+  <div class="box"></div>
+  <svg class="tail" viewBox="0 0 120 118" aria-hidden="true"><path d="M0 0 H120 C 92 34 52 70 0 118 Z" fill="#101a43"/></svg>
+
+  <div class="text brand">{{ wordmark }}</div>
+  <svg class="text badge" viewBox="0 0 66 66" aria-hidden="true">
+    <circle cx="33" cy="33" r="31" fill="#ffffff" opacity=".9"/>
+    <g fill="none" stroke="#172457" stroke-width="3"><circle cx="33" cy="33" r="20"/><ellipse cx="33" cy="33" rx="9" ry="20"/><path d="M13 33 H53 M17 23 H49 M17 43 H49"/></g>
+    <circle cx="33" cy="33" r="31" fill="none" stroke="#19b6c9" stroke-width="3"/>
+  </svg>
+  <div class="text tag">{{ style.label }}</div>
+  <div class="text goldbar"></div>
+  <div class="text headline" data-fit="headline" data-max="68" data-min="44">{{ headline|bdi }}</div>
+  <div class="text summary" data-fit="summary" data-max="30" data-min="23">{{ summary|bdi }}</div>
+  <div class="text footer"><span class="src">المصدر: {{ source_name|bdi }}</span><span class="handle">{{ handle|bdi }}</span></div>
+</div>
+<script>
+window.fitAll = function () {
+  var failed = [];
+  document.querySelectorAll('[data-fit]').forEach(function (el) {
+    var max = parseInt(el.dataset.max, 10), min = parseInt(el.dataset.min, 10);
+    var size = max;
+    el.style.fontSize = size + 'px';
+    while (el.scrollHeight > el.clientHeight + 1 && size > min) {
+      size -= 2;
+      el.style.fontSize = size + 'px';
+    }
+    if (el.scrollHeight > el.clientHeight + 1) { failed.push(el.dataset.fit); }
+  });
+  return failed;
+};
+</script>
+</body>
+</html>
