@@ -79,6 +79,7 @@ class Settings:
     gemini_model: str = "gemini-3.6-flash"
     gemini_fallback_models: tuple[str, ...] = DEFAULT_GEMINI_FALLBACK_MODELS
     llm_daily_budget: int = 16
+    gemini_image_model: str = "gemini-3.1-flash-image"
     ig_graph_base: str = "https://graph.instagram.com"
     ig_api_version: str = ""
     repository: str = DEFAULT_REPOSITORY
@@ -119,6 +120,7 @@ class Settings:
             gemini_model=get("GEMINI_MODEL", "gemini-3.6-flash"),
             gemini_fallback_models=fallbacks,
             llm_daily_budget=_env_int("LLM_DAILY_BUDGET", 16),
+            gemini_image_model=get("GEMINI_IMAGE_MODEL") or "gemini-3.1-flash-image",
             ig_graph_base=get("IG_GRAPH_BASE") or ("https://graph.facebook.com" if get("IG_ACCESS_TOKEN").startswith("EAA") else "https://graph.instagram.com"),
             ig_api_version=get("IG_API_VERSION"),
             repository=get("GITHUB_REPOSITORY", DEFAULT_REPOSITORY),

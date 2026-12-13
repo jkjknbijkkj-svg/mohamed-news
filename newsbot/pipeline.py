@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from . import collect, selection
+from .artwork import generate_collage_art
 from .caption import (
     build_github_caption,
     build_news_caption,
@@ -26,6 +27,19 @@ from .validate import normalize_github, normalize_news, validate_github, validat
 log = logging.getLogger(__name__)
 MAX_LLM_CALLS_PER_SLOT = 4
 FALLBACK_CATEGORIES = ("ai", "companies", "ecommerce")
+NEWS_CATEGORIES = ("ai", "companies", "ecommerce")
+
+
+def next_news_style(state: State) -> str:
+    """Alternate news designs post by post: classic, collage, classic, ...
+
+    Posts published before the collage style existed have no "style" and count
+    as classic, so the first news post after this change uses the collage.
+    """
+    for entry in reversed(state.data.get("published", [])):
+        if entry.get("category") in NEWS_CATEGORIES:
+            return "classic" if entry.get("style") == "collage" else "collage"
+    return "classic"
 
 
 class NoContent(Exception):
@@ -106,6 +120,8 @@ def _news(
         raise NoContent(f"no eligible candidates for category {category}")
     calls = 0
     last_problem = ""
+    style = next_news_style(state)
+    art: str | None = None
     for candidate in candidates:
         text = _gather_text(candidate, sources_cfg["limits"])
         if text is None:
@@ -128,11 +144,27 @@ def _news(
                 continue
             problems = validate_news(data, source_text, banned)
             if not problems:
+                image = None
+                used_style = style
+                if style == "collage":
+                    if art is None:
+                        art = generate_collage_art(llm.settings, state, category)
+                    try:
+                        image = render_news(
+                            renderer, category, data["headline"], data["summary"],
+                            primary.source_name, out_dir / f"{slot.id}-1.jpg",
+                            style="collage", art=art,
+                        )
+                    except TextTooLongError:
+                        # Text that only fits the classic layout keeps the post on time.
+                        log.info("Text does not fit the collage layout, using the classic one")
+                        used_style = "classic"
                 try:
-                    image = render_news(
-                        renderer, category, data["headline"], data["summary"],
-                        primary.source_name, out_dir / f"{slot.id}-1.jpg",
-                    )
+                    if image is None:
+                        image = render_news(
+                            renderer, category, data["headline"], data["summary"],
+                            primary.source_name, out_dir / f"{slot.id}-1.jpg",
+                        )
                 except TextTooLongError:
                     problems = ["the text does not fit the image: shorten the headline and the summary"]
                 else:
@@ -150,6 +182,7 @@ def _news(
                             "source_name": primary.source_name,
                             "source_urls": [item.url for item in candidate.cluster],
                             "hashtags": data["hashtags"],
+                            "style": used_style,
                         },
                     )
             last_problem = "; ".join(problems)
