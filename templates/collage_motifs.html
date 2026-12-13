@@ -1,7 +1,8 @@
 {# Paper cut-outs for the collage design, one per story subject. Each is drawn
-   around (0,0) in a box of about 360 x 330 and placed by news_collage.html. #}
-{% set K = "#141312" %}{% set R = "#d0201b" %}{% set G = "#b9b5ad" %}{% set D = "#8d8981" %}{% set W = "#f7f3ea" %}
-{% macro motif(name) %}
+   around (0,0) in a box of about 360 x 330 and placed by news_collage.html.
+   The colours default to the collage's ink, red and greys; news_sky.html passes
+   its own navy, teal and silver. #}
+{% macro motif(name, K="#141312", R="#d0201b", G="#b9b5ad", D="#8d8981", W="#f7f3ea") %}
 {% if name == "chip" %}
   {% for i in range(5) %}
   <rect x="{{ -100 + i*45 }}" y="-160" width="18" height="44" fill="{{ D }}"/>

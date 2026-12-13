@@ -138,7 +138,8 @@ class Renderer:
         return out_path
 
 
-NEWS_STYLES = ("classic", "collage")
+# News designs, posted in this order one after another.
+NEWS_STYLES = ("classic", "collage", "sky")
 
 # Paper cut-outs the collage design can show (templates/collage_motifs.html).
 VISUALS = (
@@ -205,6 +206,19 @@ def render_news(
                 "style": CATEGORY_STYLE[category],
                 "headline_head": head,
                 "headline_hot": hot,
+                "summary": summary,
+                "source_name": source_name,
+                "art": art,
+                "visual": visual if visual in VISUALS else "globe",
+            },
+            out_path,
+        )
+    if style == "sky":
+        return renderer.render(
+            "news_sky.html",
+            {
+                "style": CATEGORY_STYLE[category],
+                "headline": headline,
                 "summary": summary,
                 "source_name": source_name,
                 "art": art,

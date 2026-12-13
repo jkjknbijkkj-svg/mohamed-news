@@ -20,6 +20,7 @@ from .config import load_banned, load_sources
 from .llm import LLMBadOutput, LLMClient, generate_github, generate_news
 from .models import Candidate, PostPlan
 from .render import (
+    NEWS_STYLES,
     Renderer,
     TextTooLongError,
     pick_visual,
@@ -38,14 +39,17 @@ NEWS_CATEGORIES = ("ai", "companies", "ecommerce")
 
 
 def next_news_style(state: State) -> str:
-    """Alternate news designs post by post: classic, collage, classic, ...
+    """Rotate news designs post by post: classic, collage, sky, classic, ...
 
     Posts published before the collage style existed have no "style" and count
-    as classic, so the first news post after this change uses the collage.
+    as classic. A post that fell back to classic also counts as classic.
     """
     for entry in reversed(state.data.get("published", [])):
         if entry.get("category") in NEWS_CATEGORIES:
-            return "classic" if entry.get("style") == "collage" else "collage"
+            last = entry.get("style") or "classic"
+            if last not in NEWS_STYLES:
+                last = "classic"
+            return NEWS_STYLES[(NEWS_STYLES.index(last) + 1) % len(NEWS_STYLES)]
     return "classic"
 
 
@@ -152,20 +156,25 @@ def _news(
             if not problems:
                 image = None
                 used_style = style
-                if style == "collage":
+                if style in ("collage", "sky"):
                     visual = pick_visual(data.get("visual", ""), primary.title, category)
-                    art = generate_collage_art(
-                        llm.settings, state, category, story=primary.title, visual=visual
+                    # Gemini art is drawn in the torn-paper look, so only the collage asks for it.
+                    art = (
+                        generate_collage_art(
+                            llm.settings, state, category, story=primary.title, visual=visual
+                        )
+                        if style == "collage"
+                        else ""
                     )
                     try:
                         image = render_news(
                             renderer, category, data["headline"], data["summary"],
                             primary.source_name, out_dir / f"{slot.id}-1.jpg",
-                            style="collage", art=art, visual=visual,
+                            style=style, art=art, visual=visual,
                         )
                     except TextTooLongError:
                         # Text that only fits the classic layout keeps the post on time.
-                        log.info("Text does not fit the collage layout, using the classic one")
+                        log.info("Text does not fit the %s layout, using the classic one", style)
                         used_style = "classic"
                 try:
                     if image is None:
