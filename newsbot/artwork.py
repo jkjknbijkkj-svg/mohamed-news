@@ -97,6 +97,10 @@ def generate_collage_art(settings: Settings, state: State, category: str) -> str
             return ""
         return _to_data_uri(raw)
     except Exception as exc:  # noqa: BLE001
+        message = str(exc)
+        if "429" in message or "RESOURCE_EXHAUSTED" in message:
+            # No image quota on this key today: stop asking until tomorrow.
+            state.llm_add(date, model, ART_DAILY_BUDGET)
         log.warning(
             "Collage artwork failed (%s), using the built-in drawing: %s",
             model, redact(str(exc))[:200],
