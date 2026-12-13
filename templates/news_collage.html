@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <style>
 {{ font_css|safe }}
-:root { --paper: #efe9dd; --paper-rim: #f7f3ea; --ink: #121110; --red: #d0201b; --black: #141312; }
+:root { --paper: #f3eee4; --paper-rim: #f7f3ea; --ink: #121110; --red: #d0201b; --black: #141312; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; width: 1080px; height: 1350px; overflow: hidden; }
 body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--paper); }
@@ -13,7 +13,7 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
 .art { position: absolute; left: 0; top: 500px; width: 1080px; height: 850px; overflow: hidden; }
 .art img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
 .art svg { width: 100%; height: 100%; display: block; }
-.crumple { mix-blend-mode: multiply; opacity: .55; }
+.crumple { mix-blend-mode: multiply; opacity: .72; }
 .grain { mix-blend-mode: multiply; opacity: .10; }
 
 .text { position: absolute; z-index: 3; right: 72px; left: 72px; }
@@ -54,7 +54,7 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
       </filter>
       <filter id="crumple" x="0" y="0" width="100%" height="100%">
         <feTurbulence type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="5" seed="21" result="n"/>
-        <feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" result="l">
+        <feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="9" result="l">
           <feDistantLight azimuth="225" elevation="58"/>
         </feDiffuseLighting>
         <feColorMatrix type="saturate" values="0"/>
@@ -77,30 +77,31 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
     <img src="{{ art }}" alt="">
     {% else %}
     <svg viewBox="0 0 1080 850" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <!-- the visible window is roughly y 40-430: the red and black strips cover the rest -->
       <!-- distant torn grey paper -->
-      <path filter="url(#torn2)" fill="#d9d4ca" d="M-40 330 L260 300 L520 345 L800 310 L1120 340 L1120 600 L-40 600 Z"/>
+      <path filter="url(#torn2)" fill="#d6d1c7" d="M-40 250 L240 226 L520 262 L800 232 L1120 258 L1120 520 L-40 520 Z"/>
       <!-- torn red sun -->
-      <g filter="url(#torn)"><circle cx="270" cy="230" r="215" fill="#d0201b"/></g>
-      <!-- tall arch block (left) -->
+      <g filter="url(#torn)"><circle cx="300" cy="215" r="145" fill="#d0201b"/></g>
       <g filter="url(#paperTex)">
-        <polygon points="470,180 520,150 520,770 470,800" fill="#8d8981"/>
-        <polygon points="40,180 470,180 520,150 90,150" fill="#ddd9d1"/>
-        <path fill-rule="evenodd" fill="url(#face)" d="M40 180 H470 V800 H40 Z
-          M90 800 V380 A70 70 0 0 1 230 380 V800 Z
-          M280 800 V380 A70 70 0 0 1 420 380 V800 Z"/>
-        <path fill="url(#hole)" d="M90 800 V380 A70 70 0 0 1 230 380 V800 Z"/>
-        <path fill="url(#hole)" d="M280 800 V380 A70 70 0 0 1 420 380 V800 Z"/>
+        <!-- tall arch block (left) -->
+        <polygon points="400,130 440,104 440,520 400,540" fill="#8d8981"/>
+        <polygon points="60,130 400,130 440,104 100,104" fill="#ddd9d1"/>
+        <path fill-rule="evenodd" fill="url(#face)" d="M60 130 H400 V540 H60 Z
+          M100 540 V265 A50 50 0 0 1 200 265 V540 Z
+          M260 540 V265 A50 50 0 0 1 360 265 V540 Z"/>
+        <path fill="url(#hole)" d="M100 540 V265 A50 50 0 0 1 200 265 V540 Z"/>
+        <path fill="url(#hole)" d="M260 540 V265 A50 50 0 0 1 360 265 V540 Z"/>
         <!-- lower arch block (middle) -->
-        <polygon points="500,470 760,470 790,450 530,450" fill="#d5d1c9"/>
-        <polygon points="760,470 790,450 790,790 760,810" fill="#8d8981"/>
-        <path fill-rule="evenodd" fill="url(#face)" d="M500 470 H760 V810 H500 Z M560 810 V610 A70 70 0 0 1 700 610 V810 Z"/>
-        <path fill="url(#hole)" d="M560 810 V610 A70 70 0 0 1 700 610 V810 Z"/>
+        <polygon points="470,250 700,250 728,232 498,232" fill="#d5d1c9"/>
+        <polygon points="700,250 728,232 728,520 700,540" fill="#8d8981"/>
+        <path fill-rule="evenodd" fill="url(#face)" d="M470 250 H700 V540 H470 Z M530 540 V375 A55 55 0 0 1 640 375 V540 Z"/>
+        <path fill="url(#hole)" d="M530 540 V375 A55 55 0 0 1 640 375 V540 Z"/>
         <!-- ledge (right) where the figure stands -->
-        <polygon points="760,640 1120,640 1120,615 790,615" fill="#e1ddd5"/>
-        <rect x="760" y="640" width="360" height="200" fill="url(#face)"/>
+        <polygon points="760,340 1120,340 1120,318 786,318" fill="#e1ddd5"/>
+        <rect x="760" y="340" width="360" height="220" fill="url(#face)"/>
       </g>
-      <!-- lone figure in a long coat -->
-      <g fill="#141312">
+      <!-- lone figure in a long coat, standing on the ledge -->
+      <g fill="#141312" transform="translate(0,-300)">
         <circle cx="905" cy="478" r="15"/>
         <path d="M893 492 Q905 488 918 493 L926 540 L934 600 Q920 606 906 604 L900 640 L890 640 L888 604 Q872 606 864 598 L880 540 Z"/>
         <path d="M864 598 L846 606 L874 560 Z"/>
@@ -112,7 +113,7 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
   <!-- torn paper layers: top edge of the picture, then red and black strips -->
   <svg class="layer" viewBox="0 0 1080 1350" aria-hidden="true" style="z-index:1">
     <path filter="url(#torn2)" fill="#f7f3ea" d="M-40 470 H1120 V548 L900 532 L640 556 L380 528 L140 552 L-40 536 Z"/>
-    <path filter="url(#torn)" fill="#efe9dd" d="M-40 460 H1120 V530 L900 516 L640 540 L380 512 L140 536 L-40 520 Z"/>
+    <path filter="url(#torn)" fill="#f3eee4" d="M-40 460 H1120 V530 L900 516 L640 540 L380 512 L140 536 L-40 520 Z"/>
     <path filter="url(#torn2)" fill="#f7f3ea" d="M-40 905 L300 880 L620 900 L1120 846 V1400 H-40 Z"/>
     <path filter="url(#torn)" fill="#d0201b" d="M-40 915 L300 892 L620 912 L1120 858 V1400 H-40 Z"/>
     <path filter="url(#torn2)" fill="#f7f3ea" d="M-40 950 L420 936 L760 952 L1120 922 V1400 H-40 Z"/>
