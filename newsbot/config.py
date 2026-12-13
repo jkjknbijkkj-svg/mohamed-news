@@ -57,6 +57,14 @@ def _env_int(name: str, default: int) -> int:
         raise ConfigError(f"{name} must be an integer") from exc
 
 
+# Tried in order when the main model is overloaded (503) or out of quota, so one
+# busy model no longer fails the whole post. Override with GEMINI_FALLBACK_MODELS.
+DEFAULT_GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+)
+
+
 @dataclass(frozen=True)
 class Settings:
     gemini_api_key: str = field(default="", repr=False)
@@ -69,7 +77,7 @@ class Settings:
     backup_llm_base_url: str = ""
     backup_llm_model: str = ""
     gemini_model: str = "gemini-3.6-flash"
-    gemini_fallback_models: tuple[str, ...] = ()
+    gemini_fallback_models: tuple[str, ...] = DEFAULT_GEMINI_FALLBACK_MODELS
     llm_daily_budget: int = 16
     ig_graph_base: str = "https://graph.instagram.com"
     ig_api_version: str = ""
@@ -93,7 +101,7 @@ class Settings:
             item.strip()
             for item in get("GEMINI_FALLBACK_MODELS").split(",")
             if item.strip()
-        )
+        ) or DEFAULT_GEMINI_FALLBACK_MODELS
         host_mode = get("IMAGE_HOST_MODE", "raw").lower()
         if host_mode not in {"raw", "pages"}:
             raise ConfigError("IMAGE_HOST_MODE must be 'raw' or 'pages'")
