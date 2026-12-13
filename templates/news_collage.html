@@ -1,4 +1,5 @@
 <!doctype html>
+{% from "collage_motifs.html" import motif %}
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -52,6 +53,18 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
         <feComposite in="a" in2="SourceAlpha" operator="in" result="speck"/>
         <feBlend in="SourceGraphic" in2="speck" mode="multiply"/>
       </filter>
+      <filter id="cutout" x="-20%" y="-20%" width="140%" height="140%">
+        <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="4" result="t"/>
+        <feDisplacementMap in="d" in2="t" scale="10" xChannelSelector="R" yChannelSelector="G" result="dd"/>
+        <feFlood flood-color="#f7f3ea" result="w"/>
+        <feComposite in="w" in2="dd" operator="in" result="rim"/>
+        <feGaussianBlur in="dd" stdDeviation="5" result="sb"/>
+        <feOffset in="sb" dx="6" dy="9" result="so"/>
+        <feFlood flood-color="#000000" flood-opacity=".35"/>
+        <feComposite in2="so" operator="in" result="shadow"/>
+        <feMerge><feMergeNode in="shadow"/><feMergeNode in="rim"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
       <filter id="crumple" x="0" y="0" width="100%" height="100%">
         <feTurbulence type="fractalNoise" baseFrequency="0.007 0.009" numOctaves="5" seed="21" result="n"/>
         <feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="9" result="l">
@@ -78,34 +91,10 @@ body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--pa
     {% else %}
     <svg viewBox="0 0 1080 850" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <!-- the visible window is roughly y 40-430: the red and black strips cover the rest -->
-      <!-- distant torn grey paper -->
       <path filter="url(#torn2)" fill="#d6d1c7" d="M-40 250 L240 226 L520 262 L800 232 L1120 258 L1120 520 L-40 520 Z"/>
-      <!-- torn red sun -->
-      <g filter="url(#torn)"><circle cx="610" cy="175" r="140" fill="#d0201b"/></g>
-      <g filter="url(#paperTex)">
-        <!-- tall arch block (left) -->
-        <polygon points="400,130 440,104 440,520 400,540" fill="#8d8981"/>
-        <polygon points="60,130 400,130 440,104 100,104" fill="#ddd9d1"/>
-        <path fill-rule="evenodd" fill="url(#face)" d="M60 130 H400 V540 H60 Z
-          M100 540 V265 A50 50 0 0 1 200 265 V540 Z
-          M260 540 V265 A50 50 0 0 1 360 265 V540 Z"/>
-        <path fill="url(#hole)" d="M100 540 V265 A50 50 0 0 1 200 265 V540 Z"/>
-        <path fill="url(#hole)" d="M260 540 V265 A50 50 0 0 1 360 265 V540 Z"/>
-        <!-- lower arch block (middle) -->
-        <polygon points="470,250 700,250 728,232 498,232" fill="#d5d1c9"/>
-        <polygon points="700,250 728,232 728,520 700,540" fill="#8d8981"/>
-        <path fill-rule="evenodd" fill="url(#face)" d="M470 250 H700 V540 H470 Z M530 540 V375 A55 55 0 0 1 640 375 V540 Z"/>
-        <path fill="url(#hole)" d="M530 540 V375 A55 55 0 0 1 640 375 V540 Z"/>
-        <!-- ledge (right) where the figure stands -->
-        <polygon points="760,340 1120,340 1120,318 786,318" fill="#e1ddd5"/>
-        <rect x="760" y="340" width="360" height="220" fill="url(#face)"/>
-      </g>
-      <!-- lone figure in a long coat, standing on the ledge -->
-      <g fill="#141312" transform="translate(0,-300)">
-        <circle cx="905" cy="478" r="15"/>
-        <path d="M893 492 Q905 488 918 493 L926 540 L934 600 Q920 606 906 604 L900 640 L890 640 L888 604 Q872 606 864 598 L880 540 Z"/>
-        <path d="M864 598 L846 606 L874 560 Z"/>
-      </g>
+      <g filter="url(#torn)"><circle cx="690" cy="190" r="150" fill="#d0201b"/></g>
+      <!-- the story's subject, cut out of paper and pasted on -->
+      <g filter="url(#cutout)"><g filter="url(#paperTex)" transform="translate(520,255)">{{ motif(visual) }}</g></g>
     </svg>
     {% endif %}
   </div>

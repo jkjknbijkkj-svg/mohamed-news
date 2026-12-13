@@ -59,6 +59,7 @@ def normalize_news(data: dict[str, Any]) -> dict[str, Any]:
         "hook": _clean_str(data.get("hook")),
         "alt_text": _clean_str(data.get("alt_text")),
         "hashtags": _clean_tags(data.get("hashtags")),
+        "visual": _clean_str(data.get("visual")).lower(),
     }
 
 
