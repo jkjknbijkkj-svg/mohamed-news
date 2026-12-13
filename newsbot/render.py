@@ -137,6 +137,17 @@ class Renderer:
         return out_path
 
 
+NEWS_STYLES = ("classic", "collage")
+
+
+def split_hot_word(headline: str) -> tuple[str, str]:
+    """Split off the last word, which the collage style prints in red."""
+    words = headline.split()
+    if len(words) < 2:
+        return headline, ""
+    return " ".join(words[:-1]), words[-1]
+
+
 def render_news(
     renderer: Renderer,
     category: str,
@@ -144,7 +155,23 @@ def render_news(
     summary: str,
     source_name: str,
     out_path: Path,
+    style: str = "classic",
+    art: str = "",
 ) -> Path:
+    if style == "collage":
+        head, hot = split_hot_word(headline)
+        return renderer.render(
+            "news_collage.html",
+            {
+                "style": CATEGORY_STYLE[category],
+                "headline_head": head,
+                "headline_hot": hot,
+                "summary": summary,
+                "source_name": source_name,
+                "art": art,
+            },
+            out_path,
+        )
     return renderer.render(
         "news.html",
         {

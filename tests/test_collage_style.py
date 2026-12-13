@@ -1,0 +1,54 @@
+"""The collage design alternates with the classic one and renders its template."""
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from newsbot.config import TEMPLATES_DIR
+from newsbot.pipeline import next_news_style
+from newsbot.render import CATEGORY_STYLE, latin_bdi, split_hot_word
+
+
+class FakeState:
+    def __init__(self, published):
+        self.data = {"published": published}
+
+
+def test_alternates_post_by_post():
+    assert next_news_style(FakeState([])) == "classic"
+    # Posts from before the new style have no "style" key: they count as classic.
+    assert next_news_style(FakeState([{"category": "ai"}])) == "collage"
+    assert next_news_style(FakeState([{"category": "ai", "style": "collage"}])) == "classic"
+    assert next_news_style(FakeState([{"category": "ai", "style": "classic"}])) == "collage"
+
+
+def test_github_and_weekly_posts_do_not_break_the_rotation():
+    published = [
+        {"category": "companies", "style": "collage"},
+        {"category": "github"},
+        {"category": "weekly"},
+    ]
+    assert next_news_style(FakeState(published)) == "classic"
+
+
+def test_last_word_is_the_red_one():
+    assert split_hot_word("مايكروسوفت تطلق نموذجًا جديدًا") == ("مايكروسوفت تطلق نموذجًا", "جديدًا")
+    assert split_hot_word("كلمة") == ("كلمة", "")
+
+
+def _render(art):
+    env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=select_autoescape(["html"]))
+    env.filters["bdi"] = latin_bdi
+    return env.get_template("news_collage.html").render(
+        font_css="", wordmark="محمد نيوز", handle="@mohamed.news", style=CATEGORY_STYLE["ai"],
+        headline_head="OpenAI تكشف عن نموذج", headline_hot="جديد", summary="ملخص <b>قصير</b>",
+        source_name="The Verge", art=art,
+    )
+
+
+def test_template_uses_gemini_art_or_its_own_drawing():
+    with_art = _render("data:image/jpeg;base64,AAAA")
+    assert '<img src="data:image/jpeg;base64,AAAA"' in with_art
+    assert "lone figure" not in with_art
+    without = _render("")
+    assert "lone figure" in without and "<img" not in without
+    assert '<span class="hot">جديد</span>' in without
+    assert "<b>" not in without  # summary text is escaped
