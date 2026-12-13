@@ -73,7 +73,8 @@ Return JSON with exactly these keys:
 "summary": Arabic summary of 3 to 4 sentences, at most 380 characters,
 "hook": one short Arabic opening sentence (at most 120 characters) that makes the reader curious without exaggeration,
 "hashtags": list of 3 to 4 Arabic hashtag words without the # sign, using underscores instead of spaces,
-"alt_text": Arabic image description of at most 180 characters.
+"alt_text": Arabic image description of at most 180 characters,
+"visual": one word from this list that best pictures the story's main subject: chip, robot, phone, cart, parcel, money, chart_up, chart_down, deal, factory, car, rocket, globe, lock, energy, city, people, health.
 <<FEEDBACK>>"""
 
 GITHUB_TEMPLATE = """Write a post about an open-source GitHub repository for Arabic-speaking developers and builders.

@@ -29,6 +29,15 @@ MOTIFS = {
     "ecommerce": "paper shopping bags, stacked parcels and a small delivery van cut from paper",
     "companies": "a skyline of brutalist office towers and a rising stair of concrete blocks",
 }
+VISUAL_MOTIFS = {
+    "chip": "a computer chip", "robot": "a robot head", "phone": "a smartphone",
+    "cart": "a shopping cart", "parcel": "stacked delivery parcels", "money": "banknotes and coins",
+    "chart_up": "a rising bar chart", "chart_down": "a falling bar chart",
+    "deal": "a signed agreement document", "factory": "a factory with chimneys", "car": "a car",
+    "rocket": "a rocket and a planet", "globe": "a world globe", "lock": "a padlock",
+    "energy": "a lightning bolt and a battery", "city": "office towers", "people": "a crowd of people",
+    "health": "a medical cross and a pill",
+}
 DEFAULT_MOTIF = "brutalist concrete arches and a lone figure looking at a huge red sun"
 
 PROMPT = (
@@ -37,7 +46,8 @@ PROMPT = (
     "bold red paper, deep black paper and grey paper with a concrete texture. "
     "Every layer has rough fibrous white torn edges, visible wrinkles, creases and crumpled "
     "paper texture, and soft shadows where the layers overlap. "
-    "Subject: {motif}, plus a large torn red circle like a sun. "
+    "Subject, shown clearly as paper cut-outs: {motif}. The story is about: {story}. "
+    "Add a large torn red circle like a sun. "
     "Minimal brutalist composition, editorial poster mood. "
     "Strict palette: off-white #ece6da, red #d0201b, black #111111, concrete grey. "
     "Keep the upper third mostly plain crumpled off-white paper. "
@@ -68,7 +78,9 @@ def _to_data_uri(raw: bytes) -> str:
     return "data:image/jpeg;base64," + base64.b64encode(buffer.getvalue()).decode("ascii")
 
 
-def generate_collage_art(settings: Settings, state: State, category: str) -> str:
+def generate_collage_art(
+    settings: Settings, state: State, category: str, story: str = "", visual: str = ""
+) -> str:
     """Return a data URI of the collage picture, or "" to use the built-in drawing."""
     model = (settings.gemini_image_model or "").strip()
     if not model or model.lower() == "off" or not settings.gemini_api_key:
@@ -84,7 +96,10 @@ def generate_collage_art(settings: Settings, state: State, category: str) -> str
         client = genai.Client(api_key=settings.gemini_api_key)
         response = client.models.generate_content(
             model=model,
-            contents=PROMPT.format(motif=MOTIFS.get(category, DEFAULT_MOTIF)),
+            contents=PROMPT.format(
+                motif=VISUAL_MOTIFS.get(visual) or MOTIFS.get(category, DEFAULT_MOTIF),
+                story=story[:200] or "technology and business news",
+            ),
             config=types.GenerateContentConfig(
                 response_modalities=["IMAGE"],
                 image_config=types.ImageConfig(aspect_ratio="16:9"),

@@ -140,6 +140,43 @@ class Renderer:
 
 NEWS_STYLES = ("classic", "collage")
 
+# Paper cut-outs the collage design can show (templates/collage_motifs.html).
+VISUALS = (
+    "chip", "robot", "phone", "cart", "parcel", "money", "chart_up", "chart_down", "deal",
+    "factory", "car", "rocket", "globe", "lock", "energy", "city", "people", "health",
+)
+CATEGORY_VISUAL = {"ai": "chip", "ecommerce": "cart", "companies": "city"}
+KEYWORD_VISUALS: tuple[tuple[str, str], ...] = (
+    (r"\b(chips?|semiconductors?|gpus?|nvidia|tsmc|processors?)\b", "chip"),
+    (r"\b(robots?|robotics|humanoids?)\b", "robot"),
+    (r"\b(hack\w*|breach\w*|cyber\w*|security|privacy|ransomware)\b", "lock"),
+    (r"\b(cars?|vehicles?|ev|evs|tesla|automotive)\b", "car"),
+    (r"\b(space|rockets?|satellites?|spacex|nasa)\b", "rocket"),
+    (r"\b(health\w*|medic\w*|drugs?|pharma\w*|hospitals?)\b", "health"),
+    (r"\b(energy|power|batter(y|ies)|oil|solar|electricity)\b", "energy"),
+    (r"\b(deals?|agreements?|partnerships?|merg\w*|acqui\w*|treaty)\b", "deal"),
+    (r"\b(jobs?|layoffs?|workers?|employees?|hiring)\b", "people"),
+    (r"\b(deliver\w*|shipping|parcels?|logistics|warehouses?)\b", "parcel"),
+    (r"\b(apps?|iphone|smartphones?|phones?|android)\b", "phone"),
+    (r"\b(factor(y|ies)|manufactur\w*|plants?)\b", "factory"),
+    (r"\b(shares?|stocks?|profits?|revenue|surge\w*|soar\w*|record)\b", "chart_up"),
+    (r"\b(losses?|falls?|drops?|plunge\w*|declines?|cuts?)\b", "chart_down"),
+    (r"\b(funding|raises?|invest\w*|billion|million|prices?|tariffs?)\b", "money"),
+    (r"\b(global|countries|world|trade|exports?|imports?)\b", "globe"),
+)
+
+
+def pick_visual(chosen: str, title: str, category: str) -> str:
+    """The model's pick when valid, else a keyword match on the source title."""
+    chosen = (chosen or "").strip().lower()
+    if chosen in VISUALS:
+        return chosen
+    lowered = title.lower()
+    for pattern, visual in KEYWORD_VISUALS:
+        if re.search(pattern, lowered):
+            return visual
+    return CATEGORY_VISUAL.get(category, "globe")
+
 
 def split_hot_word(headline: str) -> tuple[str, str]:
     """Split off the last word, which the collage style prints in red."""
@@ -158,6 +195,7 @@ def render_news(
     out_path: Path,
     style: str = "classic",
     art: str = "",
+    visual: str = "globe",
 ) -> Path:
     if style == "collage":
         head, hot = split_hot_word(headline)
@@ -170,6 +208,7 @@ def render_news(
                 "summary": summary,
                 "source_name": source_name,
                 "art": art,
+                "visual": visual if visual in VISUALS else "globe",
             },
             out_path,
         )

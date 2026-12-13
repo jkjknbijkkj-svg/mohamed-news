@@ -19,7 +19,14 @@ from .caption import (
 from .config import load_banned, load_sources
 from .llm import LLMBadOutput, LLMClient, generate_github, generate_news
 from .models import Candidate, PostPlan
-from .render import Renderer, TextTooLongError, render_github, render_news, render_weekly
+from .render import (
+    Renderer,
+    TextTooLongError,
+    pick_visual,
+    render_github,
+    render_news,
+    render_weekly,
+)
 from .slots import Slot
 from .state import State
 from .validate import normalize_github, normalize_news, validate_github, validate_news
@@ -121,7 +128,6 @@ def _news(
     calls = 0
     last_problem = ""
     style = next_news_style(state)
-    art: str | None = None
     for candidate in candidates:
         text = _gather_text(candidate, sources_cfg["limits"])
         if text is None:
@@ -147,13 +153,15 @@ def _news(
                 image = None
                 used_style = style
                 if style == "collage":
-                    if art is None:
-                        art = generate_collage_art(llm.settings, state, category)
+                    visual = pick_visual(data.get("visual", ""), primary.title, category)
+                    art = generate_collage_art(
+                        llm.settings, state, category, story=primary.title, visual=visual
+                    )
                     try:
                         image = render_news(
                             renderer, category, data["headline"], data["summary"],
                             primary.source_name, out_dir / f"{slot.id}-1.jpg",
-                            style="collage", art=art,
+                            style="collage", art=art, visual=visual,
                         )
                     except TextTooLongError:
                         # Text that only fits the classic layout keeps the post on time.

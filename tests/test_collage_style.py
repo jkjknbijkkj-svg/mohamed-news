@@ -4,7 +4,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from newsbot.config import TEMPLATES_DIR
 from newsbot.pipeline import next_news_style
-from newsbot.render import CATEGORY_STYLE, latin_bdi, split_hot_word
+from newsbot.render import CATEGORY_STYLE, VISUALS, latin_bdi, pick_visual, split_hot_word
 
 
 class FakeState:
@@ -34,22 +34,22 @@ def test_last_word_is_the_red_one():
     assert split_hot_word("كلمة") == ("كلمة", "")
 
 
-def _render(art):
+def _render(art, visual="chip"):
     env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=select_autoescape(["html"]))
     env.filters["bdi"] = latin_bdi
     return env.get_template("news_collage.html").render(
         font_css="", wordmark="محمد نيوز", handle="@mohamed.news", style=CATEGORY_STYLE["ai"],
         headline_head="OpenAI تكشف عن نموذج", headline_hot="جديد", summary="ملخص <b>قصير</b>",
-        source_name="The Verge", art=art,
+        source_name="The Verge", art=art, visual=visual,
     )
 
 
 def test_template_uses_gemini_art_or_its_own_drawing():
     with_art = _render("data:image/jpeg;base64,AAAA")
     assert '<img src="data:image/jpeg;base64,AAAA"' in with_art
-    assert "lone figure" not in with_art
+    assert "cut out of paper" not in with_art
     without = _render("")
-    assert "lone figure" in without and "<img" not in without
+    assert "cut out of paper" in without and "<img" not in without
     assert '<span class="hot">جديد</span>' in without
     assert "<b>" not in without  # summary text is escaped
 
@@ -59,3 +59,20 @@ def test_numbers_and_full_stops_keep_their_order():
     assert '<bdi dir="ltr">2,800,080</bdi>' in out
     assert '<bdi dir="ltr">TSX-V</bdi>.' in out
     assert '<bdi dir="ltr">C++</bdi>' in str(latin_bdi("لغة C++ مثلا"))
+
+
+def test_every_visual_draws_something_of_its_own():
+    drawings = {}
+    for visual in VISUALS:
+        html = _render("", visual)
+        start = html.index("cut out of paper")
+        drawings[visual] = html[start:html.index("</svg>", start)]
+        assert "<rect" in drawings[visual] or "<path" in drawings[visual] or "<circle" in drawings[visual]
+    assert len(set(drawings.values())) == len(VISUALS)
+
+
+def test_visual_choice():
+    assert pick_visual("robot", "", "ai") == "robot"
+    assert pick_visual("nonsense", "Nvidia unveils a new GPU", "companies") == "chip"
+    assert pick_visual("", "Canada and India sign a trade agreement", "companies") == "deal"
+    assert pick_visual("", "Quiet day", "ecommerce") == "cart"
