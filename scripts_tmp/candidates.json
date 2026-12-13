@@ -10,7 +10,8 @@
   "url": "https://www.theguardian.com/technology/rss",
   "official": false,
   "tier": 2,
-  "domain": "theguardian.com"
+  "domain": "theguardian.com",
+  "aliases": []
  },
  {
   "id": "nyt-tech",
@@ -23,7 +24,8 @@
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
   "official": false,
   "tier": 2,
-  "domain": "nytimes.com"
+  "domain": "nytimes.com",
+  "aliases": []
  },
  {
   "id": "cnet",
@@ -33,7 +35,9 @@
   "url": "https://www.cnet.com/rss/news/",
   "official": false,
   "tier": 2,
-  "domain": "cnet.com"
+  "domain": "cnet.com",
+  "aliases": [],
+  "also_categories": []
  },
  {
   "id": "zdnet",
@@ -46,7 +50,8 @@
   "url": "https://www.zdnet.com/news/rss.xml",
   "official": false,
   "tier": 2,
-  "domain": "zdnet.com"
+  "domain": "zdnet.com",
+  "aliases": []
  },
  {
   "id": "siliconangle",
@@ -59,7 +64,8 @@
   "url": "https://siliconangle.com/feed/",
   "official": false,
   "tier": 2,
-  "domain": "siliconangle.com"
+  "domain": "siliconangle.com",
+  "aliases": []
  },
  {
   "id": "mit-tech-review-ai",
@@ -69,46 +75,80 @@
   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
   "official": false,
   "tier": 2,
-  "domain": "technologyreview.com"
+  "domain": "technologyreview.com",
+  "aliases": [],
+  "also_categories": []
  },
  {
-  "id": "ai-news",
-  "name": "AI News",
+  "id": "unite-ai",
+  "name": "Unite.AI",
   "category": "ai",
   "type": "rss",
-  "url": "https://www.artificialintelligence-news.com/feed/",
+  "url": "https://www.unite.ai/feed/",
   "official": false,
   "tier": 2,
-  "domain": "artificialintelligence-news.com"
+  "domain": "unite.ai",
+  "aliases": [],
+  "also_categories": []
  },
  {
-  "id": "chain-store-age",
-  "name": "Chain Store Age",
-  "category": "ecommerce",
+  "id": "aim",
+  "name": "Analytics India Magazine",
+  "category": "ai",
   "type": "rss",
-  "url": "https://www.chainstoreage.com/rss.xml",
+  "url": "https://analyticsindiamag.com/feed/",
   "official": false,
   "tier": 2,
-  "domain": "chainstoreage.com"
+  "domain": "analyticsindiamag.com",
+  "aliases": [],
+  "also_categories": []
  },
  {
-  "id": "retail-touchpoints",
-  "name": "Retail TouchPoints",
+  "id": "payments-dive",
+  "name": "Payments Dive",
   "category": "ecommerce",
   "type": "rss",
-  "url": "https://www.retailtouchpoints.com/feed",
+  "url": "https://www.paymentsdive.com/feeds/news/",
   "official": false,
   "tier": 2,
-  "domain": "retailtouchpoints.com"
+  "domain": "paymentsdive.com",
+  "aliases": [],
+  "also_categories": []
  },
  {
-  "id": "ecommercebytes",
-  "name": "EcommerceBytes",
+  "id": "marketplace-pulse",
+  "name": "Marketplace Pulse",
   "category": "ecommerce",
   "type": "rss",
-  "url": "https://www.ecommercebytes.com/feed/",
+  "url": "https://www.marketplacepulse.com/articles.rss",
   "official": false,
   "tier": 2,
-  "domain": "ecommercebytes.com"
+  "domain": "marketplacepulse.com",
+  "aliases": [],
+  "also_categories": []
+ },
+ {
+  "id": "ecommerce-next",
+  "name": "eCommerceNext",
+  "category": "ecommerce",
+  "type": "rss",
+  "url": "https://ecommercenext.org/feed/",
+  "official": false,
+  "tier": 2,
+  "domain": "ecommercenext.org",
+  "aliases": [],
+  "also_categories": []
+ },
+ {
+  "id": "retail-gazette",
+  "name": "Retail Gazette",
+  "category": "ecommerce",
+  "type": "rss",
+  "url": "https://www.retailgazette.co.uk/feed/",
+  "official": false,
+  "tier": 2,
+  "domain": "retailgazette.co.uk",
+  "aliases": [],
+  "also_categories": []
  }
 ]
