@@ -48,7 +48,8 @@
       "gemini-3.6-flash": 1
     },
     "2026-12-13": {
-      "gemini-3.6-flash": 1
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -675,9 +676,40 @@
       "summary": "تقوم مكتبة Fast Anything بتحليل الأوامر البرمجية البطيئة واختبار التعديلات في نسخة خاصة. كما توضح الوقت الموفر واستهلاك الذاكرة وتدعم العمل مع وكلاء الذكاء الاصطناعي عبر CLI و MCP.",
       "timestamp": "2026-12-13T22:11:40Z",
       "title": "EL4CTEO/fast-anything"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-14",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "التعاون_الدولي",
+        "الاقتصاد_الرقمي",
+        "التكنولوجيا"
+      ],
+      "headline": "تأسيس منظمة دولية للذكاء الاصطناعي في شنغهاي لتعزيز التعاون والحوكمة العالمية",
+      "ig_media_id": "18100810844147025",
+      "permalink": "https://www.instagram.com/p/Dg63ejjjd4t/",
+      "slot": "s0800",
+      "source_name": "oklahomastar.com",
+      "source_urls": [
+        "http://oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+        "http://austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+        "http://bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+        "http://batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+        "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation"
+      ],
+      "style": "collage",
+      "summary": "وقعت تسع وعشرون دولة اتفاقاً لتأسيس المنظمة الدولية لتعاون الذكاء الاصطناعي ومقرها في شنغهاي. تهدف هذه المنظمة الحكومية المستقلة إلى تعزيز التعاون الدولي والحوكمة العالمية في مجالات التكنولوجيا الحديثة. وتدعو المبادرات إلى تعميق الشراكات في الاقتصاد الرقمي لدعم النمو وتضييق الفجوة التقنية بين الدول.",
+      "timestamp": "2026-12-14T07:00:18Z",
+      "title": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation"
     }
   ],
   "seen_urls": {
+    "http://austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks": "2026-11-21T07:48:30Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": "2026-11-22T11:46:00Z",
