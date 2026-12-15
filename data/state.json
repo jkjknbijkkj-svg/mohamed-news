@@ -49,7 +49,7 @@
       "gemini-3.6-flash": 2
     },
     "2026-12-15": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -729,6 +729,28 @@
       "summary": "أعلنت شركة Apple عن تأجيل الإطلاق العام لميزتي Siri Recap و Live Rewind المخصصتين لساعتي Apple Watch Series 12 و Apple Watch Ultra 4. وأوضحت الشركة أن القرار يأتي بهدف الاستمرار في تطوير الميزات ومعالجة ملاحظات المستخدمين. وتوفر هذه التقنيات ملخصات للمحادثات وإمكانية إرجاع الصوت لآخر 15 ثانية. ورغم التأجيل، تظل الميزتان متاحتين للتجربة عبر النسخ التجريبية.",
       "timestamp": "2026-12-15T08:38:44Z",
       "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’"
+    },
+    {
+      "category": "ecommerce",
+      "date": "2026-12-15",
+      "hashtags": [
+        "تجارة_إلكترونية",
+        "برمجيات_مفتوحة_المصدر",
+        "متاجر_إلكترونية",
+        "تقنية"
+      ],
+      "headline": "منصة WooCommerce تُصنف كلاعب رئيسي في تقرير IDC MarketScape للتجارة الرقمية",
+      "ig_media_id": "18125454458083122",
+      "permalink": "https://www.instagram.com/p/Dg-FsZqDm1u/",
+      "slot": "s1230",
+      "source_name": "WooCommerce",
+      "source_urls": [
+        "https://woocommerce.com/posts/idc-marketscape-commerce-platforms-midmarket-2627"
+      ],
+      "style": "classic",
+      "summary": "أُدرجت منصة WooCommerce كلاعب رئيسي في تقرير IDC MarketScape لتقييم منصات التجارة الرقمية الموجهة للنمو. وتعتمد المنصة المفتوحة المصدر المخصصة لـ WordPress على منح التجار الملكية الكاملة للمتاجر والبيانات والرمز البرمجي. كما شهد إصدار WooCommerce 11.1 تحسينات أدت إلى زيادة سرعة طلبات البرمجة بنسبة تصل إلى 42%.",
+      "timestamp": "2026-12-15T13:02:10Z",
+      "title": "WooCommerce named in the IDC MarketScape"
     }
   ],
   "seen_urls": {
@@ -776,6 +798,7 @@
     "https://wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo": "2026-11-24T08:00:48Z",
     "https://wnyc.org/npr/nx-s1-6076340": "2026-12-12T08:26:25Z",
+    "https://woocommerce.com/posts/idc-marketscape-commerce-platforms-midmarket-2627": "2026-12-15T13:02:10Z",
     "https://wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed": "2026-12-15T08:38:44Z"
   },
