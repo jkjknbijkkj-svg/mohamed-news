@@ -29,9 +29,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-11-27": {
-      "gemini-3.6-flash": 1
-    },
     "2026-12-07": {
       "gemini-3.6-flash": 1
     },
@@ -51,6 +48,9 @@
     "2026-12-15": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 3
+    },
+    "2026-12-16": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -774,6 +774,28 @@
       "summary": "أعلنت Google DeepMind عن نتائج استخدام نماذج Gemini عبر منصة Antigravity لتطوير البحوث العلمية. وساهمت النماذج في إثبات إمكانية الذاكرة الكمومية ثلاثية الأبعاد وتحسين دقة التنبؤ بتركيب البروتينات عبر AlphaFold 3. كما ساعدت في تصميم الإنزيمات وتسريع برمجيات المحاكاة العلمية بنسبة 54 بالمئة في المتوسط.",
       "timestamp": "2026-12-16T07:49:10Z",
       "title": "How Gemini 4 is helping scientists accelerate their research"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-16",
+      "hashtags": [
+        "الأمن_السيبراني",
+        "الذكاء_الاصطناعي",
+        "ثغرات_برمجية",
+        "أخبار_الشركات"
+      ],
+      "headline": "OpenAI تكشف عن تقنية جديدة لاستغلال الثغرات البرمجية باستخدام GPT‑6 Cyber",
+      "ig_media_id": "17924189643520798",
+      "permalink": "https://www.instagram.com/p/DhBIzXCDg0-/",
+      "slot": "s1800",
+      "source_name": "OpenAI",
+      "source_urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "style": "sky",
+      "summary": "كشفت OpenAI عن تقنية جديدة تتيح للذكاء الاصطناعي تخصيص الهجمات أثناء التشغيل. وحقق نموذج GPT‑6 Cyber نجاحاً في تنفيذ الكود على ثغرة في خادم NGINX في كل المحاولات بعكس الطرق التقليدية. وتوصي الشركة الخبراء بإعادة تقييم الثغرات الأمنية واختبارها عبر أدوات الذكاء الاصطناعي.",
+      "timestamp": "2026-12-16T17:27:01Z",
+      "title": "Dynamic Weird Machine Programming"
     }
   ],
   "seen_urls": {
@@ -809,6 +831,7 @@
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
+    "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T17:27:01Z",
     "https://openai.com/index/perplexity-and-intelligence": "2026-11-23T08:08:56Z",
     "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": "2026-11-21T11:49:05Z",
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26T08:10:11Z",
