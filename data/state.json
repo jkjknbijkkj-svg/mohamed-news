@@ -50,7 +50,7 @@
       "gemini-3.6-flash": 3
     },
     "2026-12-16": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 3
     }
   },
   "pending": {
@@ -73,6 +73,7 @@
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
+    "walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "wangzan101/mika": "2026-11-22T20:18:23Z"
   },
   "published": [
@@ -796,6 +797,28 @@
       "summary": "كشفت OpenAI عن تقنية جديدة تتيح للذكاء الاصطناعي تخصيص الهجمات أثناء التشغيل. وحقق نموذج GPT‑6 Cyber نجاحاً في تنفيذ الكود على ثغرة في خادم NGINX في كل المحاولات بعكس الطرق التقليدية. وتوصي الشركة الخبراء بإعادة تقييم الثغرات الأمنية واختبارها عبر أدوات الذكاء الاصطناعي.",
       "timestamp": "2026-12-16T17:27:01Z",
       "title": "Dynamic Weird Machine Programming"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-16",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "برمجة",
+        "أدوات_المطورين",
+        "تقنية"
+      ],
+      "headline": "مشروع Freefall يقدم وكيل ذكاء اصطناعي مفتوح المصدر للصوت والشاشة على macOS",
+      "ig_media_id": "18124738847105805",
+      "permalink": "https://www.instagram.com/p/DhBcU1QkRI5/",
+      "repo": "walidboulanouar/freefall",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/walidboulanouar/freefall"
+      ],
+      "summary": "يعمل مشروع Freefall كوكيل لنظام macOS يتفاعل مع الصوت ومحتوى الشاشة لتنفيذ الإجراءات. يحلل البرنامَج المدخلات الصوتية ولحظات الشاشة ويمرر الأوامر إلى نماذج الذكاء الاصطناعي المختلفة مثل OpenAI وGoogle Gemini أو النماذج المحلية. يضم النظام بوابة أمان للتحقق من الأوامر قبل تطبيقها.",
+      "timestamp": "2026-12-16T20:17:51Z",
+      "title": "walidboulanouar/freefall"
     }
   ],
   "seen_urls": {
@@ -826,6 +849,7 @@
     "https://github.com/erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "https://github.com/mdiri-ai/SoduWork": "2026-11-24T20:24:15Z",
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
+    "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
