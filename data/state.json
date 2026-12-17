@@ -29,9 +29,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-07": {
-      "gemini-3.6-flash": 1
-    },
     "2026-12-09": {
       "gemini-3.6-flash": 1
     },
@@ -51,6 +48,9 @@
     },
     "2026-12-16": {
       "gemini-3.6-flash": 3
+    },
+    "2026-12-17": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -819,14 +819,43 @@
       "summary": "يعمل مشروع Freefall كوكيل لنظام macOS يتفاعل مع الصوت ومحتوى الشاشة لتنفيذ الإجراءات. يحلل البرنامَج المدخلات الصوتية ولحظات الشاشة ويمرر الأوامر إلى نماذج الذكاء الاصطناعي المختلفة مثل OpenAI وGoogle Gemini أو النماذج المحلية. يضم النظام بوابة أمان للتحقق من الأوامر قبل تطبيقها.",
       "timestamp": "2026-12-16T20:17:51Z",
       "title": "walidboulanouar/freefall"
+    },
+    {
+      "category": "ecommerce",
+      "date": "2026-12-17",
+      "hashtags": [
+        "التجارة_الإلكترونية",
+        "الملكية_الفكرية",
+        "العلامات_التجارية",
+        "القانون_التجاري"
+      ],
+      "headline": "محكمة Delhi High Court تقرر عدم اشتراط البيع الفعلي لإثبات الانتهاكات الإلكترونية",
+      "ig_media_id": "18195940339431331",
+      "permalink": "https://www.instagram.com/p/DhDRZKaEads/",
+      "slot": "s1230",
+      "source_name": "israelherald.com",
+      "source_urls": [
+        "http://israelherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory",
+        "http://greekherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory",
+        "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory",
+        "http://newzealandstar.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory"
+      ],
+      "style": "classic",
+      "summary": "أصدرت هيئة قضائية في محكمة Delhi High Court ضوابط جديدة بشأن الاختصاص القضائي في نزاعات الملكية الفكرية عبر الإنترنت. وأكدت المحكمة عدم ضرورة إتمام عملية بيع تجارية فعلية لرفع دعوى انتهاك العلامة التجارية. وتتطلب القضايا إثبات استهداف المستهلكين عمداً واحتمال وقوع ضرر، وذلك بناءً على نزاع بين Hindustan Unilever Limited وKwick Living (I) Private Limited.",
+      "timestamp": "2026-12-17T13:20:42Z",
+      "title": "Delhi HC full bench lays down wider jurisdiction rules for online IP infringement suits ; says actual online sale not mandatory"
     }
   ],
   "seen_urls": {
     "http://austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://greekherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
+    "http://israelherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
+    "http://newzealandstar.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "http://oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks": "2026-11-21T07:48:30Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": "2026-11-22T11:46:00Z",
