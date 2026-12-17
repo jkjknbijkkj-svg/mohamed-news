@@ -50,7 +50,8 @@
       "gemini-3.6-flash": 3
     },
     "2026-12-17": {
-      "gemini-3.6-flash": 1
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -844,6 +845,28 @@
       "summary": "أصدرت هيئة قضائية في محكمة Delhi High Court ضوابط جديدة بشأن الاختصاص القضائي في نزاعات الملكية الفكرية عبر الإنترنت. وأكدت المحكمة عدم ضرورة إتمام عملية بيع تجارية فعلية لرفع دعوى انتهاك العلامة التجارية. وتتطلب القضايا إثبات استهداف المستهلكين عمداً واحتمال وقوع ضرر، وذلك بناءً على نزاع بين Hindustan Unilever Limited وKwick Living (I) Private Limited.",
       "timestamp": "2026-12-17T13:20:42Z",
       "title": "Delhi HC full bench lays down wider jurisdiction rules for online IP infringement suits ; says actual online sale not mandatory"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-17",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "تقنية",
+        "محاكاة_رقمية",
+        "تطوير_البرمجيات"
+      ],
+      "headline": "مطورو البرمجيات يعتمدون على وكلاء AI ومكتبات NVIDIA Omniverse لبناء المحاكاة",
+      "ig_media_id": "18202274779392497",
+      "permalink": "https://www.instagram.com/p/DhDsiEVDpAV/",
+      "slot": "s1800",
+      "source_name": "NVIDIA",
+      "source_urls": [
+        "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
+      ],
+      "style": "collage",
+      "summary": "دمج مطورون نماذج AI متقدمة مع مكتبات NVIDIA Omniverse لتطوير تطبيقات المحاكاة واختبار التصاميم. يعتمد المطورون على توجيه وكلاء AI عبر تعليمات نصية لمراجعة النتائج وتعديلها. توفر مكتبات المنصة قدرات متقدمة لمعالجة الفيزياء والعرض البصري واختبار التفاعلات الأجسام المعقدة.",
+      "timestamp": "2026-12-17T17:17:47Z",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
     }
   ],
   "seen_urls": {
@@ -866,6 +889,7 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T07:49:10Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": "2026-11-23T17:30:43Z",
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": "2026-12-17T17:17:47Z",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-26T17:32:10Z",
     "https://cnbc.com/2026/11/23/anthropic-nvidia-shares.html": "2026-11-24T08:00:48Z",
     "https://cnbc.com/2026/11/23/jim-cramer-nvidia-jensen-huang-ceo-return.html": "2026-11-24T08:00:48Z",
