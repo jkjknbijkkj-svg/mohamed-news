@@ -51,7 +51,7 @@
       "gemini-3.6-flash": 3
     },
     "2026-12-18": {
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 4
     }
   },
   "pending": {
@@ -69,6 +69,7 @@
     }
   },
   "posted_repos": {
+    "51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
@@ -946,6 +947,28 @@
       "source_urls": [],
       "timestamp": "2026-12-18T18:12:39Z",
       "title": "weekly 12–18 ديسمبر 2026"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-18",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "برمجة",
+        "أدوات_المطورين",
+        "مصدر_مفتوح"
+      ],
+      "headline": "أداة مفتوحة المصدر لتثبيت وتحديد نماذج الذكاء الاصطناعي المحلية وتعديلها بسهولة",
+      "ig_media_id": "17923645491551766",
+      "permalink": "https://www.instagram.com/p/DhGpx3KkYiL/",
+      "repo": "51bodila/all-uncensored-ai",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/51bodila/all-uncensored-ai"
+      ],
+      "summary": "تقوم الأداة بفحص مواصفات الجهاز لتحديد النموذج المناسب لعتاد الحاسوب. ثم تقوم بتثبيت Ollama وضبط حجم السياق واختبار سرعة الاستجابة. تعمل دون الحاجة للاتصال بالإنترنت وتدعم Windows و macOS و Linux والأجهزة الذكية.",
+      "timestamp": "2026-12-18T20:51:38Z",
+      "title": "51bodila/all-uncensored-ai"
     }
   ],
   "seen_urls": {
@@ -977,6 +1000,7 @@
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16T07:49:10Z",
     "https://engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist": "2026-11-24T17:28:10Z",
     "https://engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features": "2026-12-15T08:38:44Z",
+    "https://github.com/51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
     "https://github.com/ccch1mneyyy/dsh-Go": "2026-11-23T20:27:40Z",
     "https://github.com/erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
