@@ -29,9 +29,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-09": {
-      "gemini-3.6-flash": 1
-    },
     "2026-12-11": {
       "gemini-3.6-flash": 2
     },
@@ -52,6 +49,9 @@
     "2026-12-17": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 3
+    },
+    "2026-12-18": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -890,6 +890,28 @@
       "summary": "تعمل هذه الأداة بلغة Python على إنشاء وإرسال خطابات قانونية لحذف البيانات وإلغاء الاشتراك إلى سماسرة البيانات. كما تقوم بتتبع الردود وتحليلها لمتابعة الجهات التي لا تستجيب، مع الاحتفاظ بجميع تفاصيلك داخل جهازك الشخصي.",
       "timestamp": "2026-12-17T20:45:08Z",
       "title": "gary23w/f-ck_data_brokers"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-18",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "تكنولوجيا",
+        "نماذج_مفتوحة"
+      ],
+      "headline": "Mistral AI تكشف عن نماذج الذكاء الاصطناعي Mistral 5 بالشراكة مع NVIDIA",
+      "ig_media_id": "18086797256721587",
+      "permalink": "https://www.instagram.com/p/DhF0SBLGq_M/",
+      "slot": "s1230",
+      "source_name": "Mistral AI",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-5",
+        "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe"
+      ],
+      "style": "sky",
+      "summary": "قدمت شركة Mistral AI معاينة لنماذج Mistral 5 وتضم طرازي Nano و Flash. تم تطوير هذه النماذج بالتعاون مع NVIDIA وتتميز بأداء عالٍ في مجالات الدفاع السيبراني والبرمجة. تتوفر النماذج بموجب ترخيص مفتوح الأوزان لتقديم كفاءة أعلى وتكلفة أقل.",
+      "timestamp": "2026-12-18T13:03:53Z",
+      "title": "Mistral 5. Nano and Flash"
     }
   ],
   "seen_urls": {
@@ -930,6 +952,8 @@
     "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": "2026-12-18T13:03:53Z",
+    "https://mistral.ai/news/mistral-5": "2026-12-18T13:03:53Z",
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T17:27:01Z",
