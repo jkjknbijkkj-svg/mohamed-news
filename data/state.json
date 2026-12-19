@@ -29,9 +29,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-11": {
-      "gemini-3.6-flash": 2
-    },
     "2026-12-12": {
       "gemini-3.6-flash": 1
     },
@@ -52,6 +49,10 @@
     },
     "2026-12-18": {
       "gemini-3.6-flash": 4
+    },
+    "2026-12-19": {
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -969,6 +970,28 @@
       "summary": "تقوم الأداة بفحص مواصفات الجهاز لتحديد النموذج المناسب لعتاد الحاسوب. ثم تقوم بتثبيت Ollama وضبط حجم السياق واختبار سرعة الاستجابة. تعمل دون الحاجة للاتصال بالإنترنت وتدعم Windows و macOS و Linux والأجهزة الذكية.",
       "timestamp": "2026-12-18T20:51:38Z",
       "title": "51bodila/all-uncensored-ai"
+    },
+    {
+      "category": "ecommerce",
+      "date": "2026-12-19",
+      "hashtags": [
+        "التجارة_الإلكترونية",
+        "الذكاء_الاصطناعي",
+        "تحديثات_تقنية",
+        "تسوق_إلكتروني"
+      ],
+      "headline": "إطلاق إصدار WooCommerce 11.4 لتمكين وكلاء الذكاء الاصطناعي من التسوق",
+      "ig_media_id": "18202378975358748",
+      "permalink": "https://www.instagram.com/p/DhIVwYgmIKr/",
+      "slot": "s1230",
+      "source_name": "WooCommerce",
+      "source_urls": [
+        "https://woocommerce.com/posts/woocommerce-11-4"
+      ],
+      "style": "collage",
+      "summary": "أطلق نظام WooCommerce تحديثه الجديد 11.4 الذي يتيح لوكلاء الذكاء الاصطناعي تصفح المتاجر وإنشاء سلات التسوق. وتظل عمليات الدفع النهائية منفذة مباشرة على موقع المتجر لحفظ بيانات المبيعات. كما أضاف التحديث قائمة مراجعة لتوافق المتاجر مع المعايير وتطويرات على أدوات تصفية المنتجات.",
+      "timestamp": "2026-12-19T12:34:56Z",
+      "title": "What’s new in WooCommerce 11.4: Open your store to AI shoppers"
     }
   ],
   "seen_urls": {
@@ -1032,6 +1055,7 @@
     "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo": "2026-11-24T08:00:48Z",
     "https://wnyc.org/npr/nx-s1-6076340": "2026-12-12T08:26:25Z",
     "https://woocommerce.com/posts/idc-marketscape-commerce-platforms-midmarket-2627": "2026-12-15T13:02:10Z",
+    "https://woocommerce.com/posts/woocommerce-11-4": "2026-12-19T12:34:56Z",
     "https://wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed": "2026-12-15T08:38:44Z"
   },
