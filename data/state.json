@@ -52,7 +52,7 @@
     },
     "2026-12-19": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 3
     }
   },
   "pending": {
@@ -78,7 +78,8 @@
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
     "walidboulanouar/freefall": "2026-12-16T20:17:51Z",
-    "wangzan101/mika": "2026-11-22T20:18:23Z"
+    "wangzan101/mika": "2026-11-22T20:18:23Z",
+    "wrong-nebula/sculta": "2026-12-19T20:00:46Z"
   },
   "published": [
     {
@@ -1013,6 +1014,28 @@
       "summary": "كشفت شركة OpenAI عن نموذج GPT-Live-1.2 الذي يسمح لخدمة ChatGPT بالاستماع والتحدث والرؤية في وقت واحد. ويوفر النموذج الجديد ميزات الاستجابة المباشرة عبر الكاميرا ومشاركة الشاشة على نظامي iOS و Android. كما يتضمن إطلاق أصوات جديدة بلغات متعددة وإتاحة تقنياته للمطورين عبر API.",
       "timestamp": "2026-12-19T17:25:09Z",
       "title": "Introducing GPT-Live-1.2 with full-duplex video"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-19",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "نمذجة_ثلاثية_الأبعاد",
+        "مفتوح_المصدر",
+        "برمجة"
+      ],
+      "headline": "محرك نمذجة ثلاثية الأبعاد بلغة Rust لمساعدات الذكاء الاصطناعي",
+      "ig_media_id": "18185851648428311",
+      "permalink": "https://www.instagram.com/p/DhJIyD_gUPE/",
+      "repo": "wrong-nebula/sculta",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/wrong-nebula/sculta"
+      ],
+      "summary": "محرك نمذجة ثلاثية الأبعاد خفيف الوزن ومفتوح المصدر مكتوب بلغة Rust ومصمم لوكلاء AI. يستبدل بيئة Blender بلغة تصريحية تدعى Sculta-Pipe، ويدعم استيراد وتصدير صيغ متعددة مثل GLB وSTEP، مع توفير ميزة عرض الصور دون الحاجة إلى GPU.",
+      "timestamp": "2026-12-19T20:00:46Z",
+      "title": "wrong-nebula/sculta"
     }
   ],
   "seen_urls": {
@@ -1053,6 +1076,7 @@
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
+    "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": "2026-12-18T17:00:12Z",
