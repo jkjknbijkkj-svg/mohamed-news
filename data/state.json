@@ -52,7 +52,7 @@
     },
     "2026-12-19": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -992,6 +992,27 @@
       "summary": "أطلق نظام WooCommerce تحديثه الجديد 11.4 الذي يتيح لوكلاء الذكاء الاصطناعي تصفح المتاجر وإنشاء سلات التسوق. وتظل عمليات الدفع النهائية منفذة مباشرة على موقع المتجر لحفظ بيانات المبيعات. كما أضاف التحديث قائمة مراجعة لتوافق المتاجر مع المعايير وتطويرات على أدوات تصفية المنتجات.",
       "timestamp": "2026-12-19T12:34:56Z",
       "title": "What’s new in WooCommerce 11.4: Open your store to AI shoppers"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-19",
+      "hashtags": [
+        "ذكاء_صناعي",
+        "تقنية",
+        "أخبار_الشركات"
+      ],
+      "headline": "شركة OpenAI تطلق نموذج GPT-Live-1.2 لدعم الفيديو المباشر والتفاعل الصوتي",
+      "ig_media_id": "17882719869566915",
+      "permalink": "https://www.instagram.com/p/DhI2-aYDYaH/",
+      "slot": "s1800",
+      "source_name": "OpenAI",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "style": "sky",
+      "summary": "كشفت شركة OpenAI عن نموذج GPT-Live-1.2 الذي يسمح لخدمة ChatGPT بالاستماع والتحدث والرؤية في وقت واحد. ويوفر النموذج الجديد ميزات الاستجابة المباشرة عبر الكاميرا ومشاركة الشاشة على نظامي iOS و Android. كما يتضمن إطلاق أصوات جديدة بلغات متعددة وإتاحة تقنياته للمطورين عبر API.",
+      "timestamp": "2026-12-19T17:25:09Z",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video"
     }
   ],
   "seen_urls": {
@@ -1040,6 +1061,7 @@
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T17:27:01Z",
+    "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19T17:25:09Z",
     "https://openai.com/index/perplexity-and-intelligence": "2026-11-23T08:08:56Z",
     "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": "2026-11-21T11:49:05Z",
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26T08:10:11Z",
