@@ -29,9 +29,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-12": {
-      "gemini-3.6-flash": 1
-    },
     "2026-12-13": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 2
@@ -53,6 +50,9 @@
     "2026-12-19": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 3
+    },
+    "2026-12-20": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -1036,6 +1036,29 @@
       "summary": "محرك نمذجة ثلاثية الأبعاد خفيف الوزن ومفتوح المصدر مكتوب بلغة Rust ومصمم لوكلاء AI. يستبدل بيئة Blender بلغة تصريحية تدعى Sculta-Pipe، ويدعم استيراد وتصدير صيغ متعددة مثل GLB وSTEP، مع توفير ميزة عرض الصور دون الحاجة إلى GPU.",
       "timestamp": "2026-12-19T20:00:46Z",
       "title": "wrong-nebula/sculta"
+    },
+    {
+      "category": "ai",
+      "date": "2026-12-20",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "شرائح_الكترونية",
+        "التكنولوجيا",
+        "الاقتصاد_الأمريكي"
+      ],
+      "headline": "تزايد الضغوط السياسية على إدارة Trump بسبب تجاوزات ضوابط تصدير شرائح Nvidia",
+      "ig_media_id": "17927032041464804",
+      "permalink": "https://www.instagram.com/p/DhK6rMcoTMc/",
+      "slot": "s1230",
+      "source_name": "news.wjct.org",
+      "source_urls": [
+        "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
+        "https://wfdd.org/politics-government/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration"
+      ],
+      "style": "classic",
+      "summary": "يواجه مسؤولون في إدارة President Trump انتقادات من أعضاء في الكونغرس بشأن كيفية وصول شرائح الذكاء الاصطناعي المتقدمة من شركة Nvidia إلى China. وشهِد استماع في لجنة المصارف بمجلس الشيوخ تدقيقاً حول الالتزام بقواعد التصدير الأمريكية. وتثير القضية مخاوف لدى الحزبين بشأن المخاطر الأمنية وتأثير الشركة على الاقتصاد والأسواق المالية.",
+      "timestamp": "2026-12-20T12:36:02Z",
+      "title": "The Nvidia scandal is coming for the Trump administration"
     }
   ],
   "seen_urls": {
@@ -1082,6 +1105,7 @@
     "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": "2026-12-18T17:00:12Z",
     "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": "2026-12-18T13:03:53Z",
     "https://mistral.ai/news/mistral-5": "2026-12-18T13:03:53Z",
+    "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T17:27:01Z",
@@ -1097,6 +1121,7 @@
     "https://theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": "2026-12-15T08:38:44Z",
     "https://theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list": "2026-11-24T17:28:10Z",
     "https://unite.ai/apple-keeps-siri-recap-and-live-rewind-in-beta-as-27-3-updates-ship": "2026-12-15T08:38:44Z",
+    "https://wfdd.org/politics-government/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
     "https://wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo": "2026-11-24T08:00:48Z",
     "https://wnyc.org/npr/nx-s1-6076340": "2026-12-12T08:26:25Z",
