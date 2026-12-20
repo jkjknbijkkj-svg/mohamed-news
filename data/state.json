@@ -57,7 +57,7 @@
       "gemini-3.6-flash": 3
     },
     "2026-12-20": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -76,6 +76,7 @@
   },
   "posted_repos": {
     "51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
+    "alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
@@ -1064,6 +1065,28 @@
       "summary": "يواجه مسؤولون في إدارة President Trump انتقادات من أعضاء في الكونغرس بشأن كيفية وصول شرائح الذكاء الاصطناعي المتقدمة من شركة Nvidia إلى China. وشهِد استماع في لجنة المصارف بمجلس الشيوخ تدقيقاً حول الالتزام بقواعد التصدير الأمريكية. وتثير القضية مخاوف لدى الحزبين بشأن المخاطر الأمنية وتأثير الشركة على الاقتصاد والأسواق المالية.",
       "timestamp": "2026-12-20T12:36:02Z",
       "title": "The Nvidia scandal is coming for the Trump administration"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-20",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "برمجة",
+        "تطوير_الأنظمة",
+        "عتاد"
+      ],
+      "headline": "نظام تشغيل للذكاء الاصطناعي يعمل مباشرة على العتاد بدون Linux أو CUDA",
+      "ig_media_id": "18123505507797226",
+      "permalink": "https://www.instagram.com/p/DhLvuQXmvHV/",
+      "repo": "alesha-pro/llm.asm",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/alesha-pro/llm.asm"
+      ],
+      "summary": "يقدم llm.asm بيئة تنفيذ مكتوبة بلغة x86-64 NASM وSM86 SASS للإقلاع المباشر من UEFI على بطاقة RTX 3090. يستغني المشروع عن Linux وCUDA وبرامج NVIDIA ليعمل نموذج Qwen4-35B-A3B مباشرة على العتاد. كما يتضمن مجمع Tiny C لتشغيل وتحديث تطبيقات C فورياً في ذاكرة RAM-FS.",
+      "timestamp": "2026-12-20T20:19:34Z",
+      "title": "alesha-pro/llm.asm"
     }
   ],
   "seen_urls": {
@@ -1097,6 +1120,7 @@
     "https://engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features": "2026-12-15T08:38:44Z",
     "https://github.com/51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
+    "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "https://github.com/ccch1mneyyy/dsh-Go": "2026-11-23T20:27:40Z",
     "https://github.com/erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
