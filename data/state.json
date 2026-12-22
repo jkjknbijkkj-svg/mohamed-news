@@ -34,10 +34,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-15": {
-      "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 3
-    },
     "2026-12-16": {
       "gemini-3.6-flash": 3
     },
@@ -57,6 +53,10 @@
     },
     "2026-12-21": {
       "gemini-3.7-flash": 1
+    },
+    "2026-12-22": {
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -1109,6 +1109,27 @@
       "summary": "يتيح مشروع Game-Anything تحويل المفاهيم التعليمية إلى ألعاب تفاعلية تعتمد على اتخاذ القرارات والتغذية الراجعة الفورية. يدعم المستودع إنشاء وتعديل الألعاب عبر وكلاء برمجيات بالاستعانة بأدوات MCP ومكتبة GameHub، ويغطي مواضيع تعليمية متعددة كالفيزياء والاقتصاد والبرمجة.",
       "timestamp": "2026-12-21T20:16:36Z",
       "title": "HKUDS/Game-Anything"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-22",
+      "hashtags": [
+        "الذكاء_الاصطناعي",
+        "البحث_العلمي",
+        "تكنولوجيا"
+      ],
+      "headline": "إطلاق فريق Mistral Discovery من شركة Mistral AI لدعم الأبحاث العلمية",
+      "ig_media_id": "17984672360918724",
+      "permalink": "https://www.instagram.com/p/DhQpkn4jXfV/",
+      "slot": "s1800",
+      "source_name": "Mistral AI",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-discovery"
+      ],
+      "style": "collage",
+      "summary": "أعلنت شركة Mistral AI عن إطلاق فريق البحث Mistral Discovery لتطوير الاكتشافات العلمية باستخدام نماذج الذكاء الاصطناعي المفتوحة. يجمع الفريق بين العلماء وباحثي الذكاء الاصطناعي والمهندسين لمعالجة التحديات الأساسية في العلوم. كما يهدف المشروع إلى توفير أدوات حسابية ونماذج متاحة للباحثين بالتعاون مع شركاء مثل CERN وCNRS.",
+      "timestamp": "2026-12-22T18:01:55Z",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists"
     }
   ],
   "seen_urls": {
@@ -1122,9 +1143,7 @@
     "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
-    "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": "2026-11-22T11:46:00Z",
     "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls": "2026-11-25T08:00:59Z",
-    "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick": "2026-11-22T07:48:32Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T07:49:10Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
@@ -1154,6 +1173,7 @@
     "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": "2026-12-18T17:00:12Z",
     "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": "2026-12-18T13:03:53Z",
     "https://mistral.ai/news/mistral-5": "2026-12-18T13:03:53Z",
+    "https://mistral.ai/news/mistral-discovery": "2026-12-22T18:01:55Z",
     "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
