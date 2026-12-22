@@ -56,7 +56,7 @@
     },
     "2026-12-22": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -82,6 +82,7 @@
     "gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "hkuds/game-anything": "2026-12-21T20:16:36Z",
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
+    "nexu-io/opengame": "2026-12-22T20:31:49Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
     "walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "wangzan101/mika": "2026-11-22T20:18:23Z",
@@ -1130,6 +1131,27 @@
       "summary": "أعلنت شركة Mistral AI عن إطلاق فريق البحث Mistral Discovery لتطوير الاكتشافات العلمية باستخدام نماذج الذكاء الاصطناعي المفتوحة. يجمع الفريق بين العلماء وباحثي الذكاء الاصطناعي والمهندسين لمعالجة التحديات الأساسية في العلوم. كما يهدف المشروع إلى توفير أدوات حسابية ونماذج متاحة للباحثين بالتعاون مع شركاء مثل CERN وCNRS.",
       "timestamp": "2026-12-22T18:01:55Z",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-22",
+      "hashtags": [
+        "تطوير_الألعاب",
+        "الذكاء_الاصطناعي",
+        "مشاريع_مفتوحة_المصدر"
+      ],
+      "headline": "مشروع مفتوح المصدر لتحويل وكلاء الذكاء الاصطناعي إلى استوديو تطوير ألعاب",
+      "ig_media_id": "18022733327968705",
+      "permalink": "https://www.instagram.com/p/DhQ6sQFGKwO/",
+      "repo": "nexu-io/opengame",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/nexu-io/opengame"
+      ],
+      "summary": "يتيح OpenGame استخدام وكلاء برمجة مثل DeepSeek وClaude Code لبناء ألعاب ثلاثية الأبعاد وألعاب مصغرة. يوفر المشروع 25 قالباً جاهزاً لإعادة التعديل والتصميم، مع إمكانية النشر على منصات مثل Telegram وitch.io وتصدير الإعلانات التفاعلية.",
+      "timestamp": "2026-12-22T20:31:49Z",
+      "title": "nexu-io/opengame"
     }
   ],
   "seen_urls": {
@@ -1164,9 +1186,9 @@
     "https://github.com/ccch1mneyyy/dsh-Go": "2026-11-23T20:27:40Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "https://github.com/mdiri-ai/SoduWork": "2026-11-24T20:24:15Z",
+    "https://github.com/nexu-io/opengame": "2026-12-22T20:31:49Z",
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
-    "https://github.com/wangzan101/Mika": "2026-11-22T20:18:23Z",
     "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
