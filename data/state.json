@@ -56,7 +56,7 @@
       "gemini-3.6-flash": 2
     },
     "2026-12-23": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -1175,6 +1175,28 @@
       "summary": "أظهرت بيانات جديدة زيادة إنفاق المستهلكين عبر الإنترنت بنسب تفوقت على المبيعات المباشرة في المتاجر. وتراوحت نسبة نمو التجارة الإلكترونية بين 8.6% وفق Adobe و13.7% بحسب Mastercard SpendingPulse. وساهم انخفاض أسعار الوقود وقوة سوق العمل في تعزيز القدرة الشرائية للمستهلكين خلال هذه الفترة.",
       "timestamp": "2026-12-23T14:00:37Z",
       "title": "Holiday sales up 5 % early this holiday season with falling gas prices"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-23",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "تحليل_البيانات",
+        "تقنية_المعلومات",
+        "لوحات_البيانات"
+      ],
+      "headline": "تطرح AWS ميزة جديدة لنقل لوحات البيانات من Tableau و Power BI",
+      "ig_media_id": "18142982473642895",
+      "permalink": "https://www.instagram.com/p/DhTOZqpILEO/",
+      "slot": "s1800",
+      "source_name": "AWS",
+      "source_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration"
+      ],
+      "style": "classic",
+      "summary": "قدمت AWS ميزة جديدة لإعادة بناء لوحات البيانات المصممة في Tableau و Power BI داخل خدمة AWS Quick Sight. وتتيح هذه الأداة للمستخدمين رفع ملفات التحليلات وتحويل المخططات والحقول والحسابات بأسلوب تفاعلي عبر المحادثة. وتعتمد العملية على البيانات المجهزة مسبقاً في مجموعات بيانات AWS Quick لإنشاء التقارير التحليلية النهائية.",
+      "timestamp": "2026-12-23T18:02:16Z",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
     }
   ],
   "seen_urls": {
@@ -1188,12 +1210,12 @@
     "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
+    "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-23T18:02:16Z",
     "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls": "2026-11-25T08:00:59Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T07:49:10Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "2026-12-18T17:00:12Z",
-    "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": "2026-11-23T17:30:43Z",
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": "2026-12-17T17:17:47Z",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-26T17:32:10Z",
     "https://bostonherald.com/2026/12/22/holiday-retail-sales": "2026-12-23T14:00:37Z",
