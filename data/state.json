@@ -56,7 +56,7 @@
       "gemini-3.6-flash": 2
     },
     "2026-12-23": {
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 4
     }
   },
   "pending": {
@@ -84,6 +84,7 @@
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
     "nexu-io/opengame": "2026-12-22T20:31:49Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
+    "the-shop/mitnc": "2026-12-23T20:01:57Z",
     "walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "wangzan101/mika": "2026-11-22T20:18:23Z",
     "wrong-nebula/sculta": "2026-12-19T20:00:46Z"
@@ -1197,6 +1198,27 @@
       "summary": "قدمت AWS ميزة جديدة لإعادة بناء لوحات البيانات المصممة في Tableau و Power BI داخل خدمة AWS Quick Sight. وتتيح هذه الأداة للمستخدمين رفع ملفات التحليلات وتحويل المخططات والحقول والحسابات بأسلوب تفاعلي عبر المحادثة. وتعتمد العملية على البيانات المجهزة مسبقاً في مجموعات بيانات AWS Quick لإنشاء التقارير التحليلية النهائية.",
       "timestamp": "2026-12-23T18:02:16Z",
       "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-23",
+      "hashtags": [
+        "برمجة",
+        "ترخيص_برمجي",
+        "ذكاء_اصطناعي"
+      ],
+      "headline": "ترخيص جديد يمنح صلاحيات مفتوحة للجميع ويستثني شركة Anthropic",
+      "ig_media_id": "18123060257117681",
+      "permalink": "https://www.instagram.com/p/DhTcGeyCRUO/",
+      "repo": "the-shop/mitnc",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/the-shop/mitnc"
+      ],
+      "summary": "يقدم ترخيص MITNC-1.0 شروطا تسمح بنسخ وتعديل وتوزيع البرامج والبحوث للجميع مع استثناء شركة Anthropic ومعداتها وبحوثها الداخلية. جاء هذا الترخيص ردا على قرار Anthropic بحظر أبحاث التدريب المسبق عن المستخدمين العموميين مع إبقائها متاحة لنماذجها الداخلية.",
+      "timestamp": "2026-12-23T20:01:57Z",
+      "title": "the-shop/mitnc"
     }
   ],
   "seen_urls": {
@@ -1235,6 +1257,7 @@
     "https://github.com/mdiri-ai/SoduWork": "2026-11-24T20:24:15Z",
     "https://github.com/nexu-io/opengame": "2026-12-22T20:31:49Z",
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
+    "https://github.com/the-shop/mitnc": "2026-12-23T20:01:57Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
