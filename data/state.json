@@ -56,7 +56,7 @@
     },
     "2026-12-24": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -1241,6 +1241,32 @@
       "summary": "أعلنت Google Research عن نظام ذكاء اصطناعي يعتمد على وكلاء متعددين لتحويل بيانات مطيافية NMR إلى هياكل جزيئية دقيقة. يدمج النظام بين الكيمياء القائمة على القواعد والتعلم الآلي ثلاثي الأبعاد باستخدام Gemini 4 Argon. وحقق النظام نسبة نجاح بلغت 95% في حل الهياكل الجزيئية خلال اختبار شمل 20 مسألة كيميائية معقدة.",
       "timestamp": "2026-12-24T14:09:39Z",
       "title": "Transforming raw NMR spectra into precise molecular structures"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-24",
+      "hashtags": [
+        "رقائق_إلكترونية",
+        "أخبار_الشركات",
+        "سنغافورة",
+        "حوسبة_سحابية"
+      ],
+      "headline": "تتوجه سنغافورة لتوجيه اتهامات جنائية ضد شركة Megaspeed بسبب تهريب شرائح Nvidia",
+      "ig_media_id": "17989139484154121",
+      "permalink": "https://www.instagram.com/p/DhVxGYylY1p/",
+      "slot": "s1800",
+      "source_name": "kxic.iheart.com",
+      "source_urls": [
+        "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling",
+        "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling",
+        "https://wtam.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling",
+        "https://newsradio710.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling",
+        "https://wmrn.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling"
+      ],
+      "style": "sky",
+      "summary": "تعتزم السلطات في سنغافورة توجيه اتهامات جنائية لشركة Megaspeed تتعلق بالتعامل مع عوائد إجرامية ناتجة عن تهريب شرائح Nvidia إلى الصين. وتواجه الشركة أيضاً تحقيقات أمريكية بشأن انتهاك قوانين ضوابط التصدير وتورط مفترض في مخطط تهريب ضخم. وفي المقابل، خفضت وكالة S&P Global Ratings التصنيف الائتماني لشركة Nvidia بسبب مخاوف الحوكمة.",
+      "timestamp": "2026-12-24T17:43:56Z",
+      "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Sports Radio 800 KXIC"
     }
   ],
   "seen_urls": {
@@ -1266,7 +1292,6 @@
     "https://cnet.com/tech/apple-siri-recap-live-rewind-delay": "2026-12-15T08:38:44Z",
     "https://coast931.com/news/030030-visa-holiday-sales-up-5-early-this-holiday-season-as-falling-gas-prices-give-americans-wiggle-room": "2026-12-23T14:00:37Z",
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16T07:49:10Z",
-    "https://engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist": "2026-11-24T17:28:10Z",
     "https://engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features": "2026-12-15T08:38:44Z",
     "https://github.com/51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
@@ -1281,28 +1306,32 @@
     "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": "2026-12-18T17:00:12Z",
     "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": "2026-12-18T13:03:53Z",
     "https://mistral.ai/news/mistral-5": "2026-12-18T13:03:53Z",
     "https://mistral.ai/news/mistral-discovery": "2026-12-22T18:01:55Z",
     "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
     "https://news.wjct.org/tech/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://newsradio710.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T18:53:48Z",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T17:27:01Z",
     "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19T17:25:09Z",
+    "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": "2026-12-24T14:09:39Z",
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26T08:10:11Z",
     "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": "2026-12-15T08:38:44Z",
     "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls": "2026-11-26T12:06:39Z",
     "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia": "2026-11-26T12:06:39Z",
     "https://theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": "2026-12-15T08:38:44Z",
-    "https://theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list": "2026-11-24T17:28:10Z",
     "https://unite.ai/apple-keeps-siri-recap-and-live-rewind-in-beta-as-27-3-updates-ship": "2026-12-15T08:38:44Z",
     "https://wfdd.org/politics-government/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
     "https://wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://wmrn.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://wnyc.org/npr/nx-s1-6076340": "2026-12-12T08:26:25Z",
     "https://woocommerce.com/posts/idc-marketscape-commerce-platforms-midmarket-2627": "2026-12-15T13:02:10Z",
     "https://woocommerce.com/posts/woocommerce-11-4": "2026-12-19T12:34:56Z",
+    "https://wtam.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
     "https://zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed": "2026-12-15T08:38:44Z"
   },
