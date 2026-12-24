@@ -56,7 +56,7 @@
     },
     "2026-12-24": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 3
     }
   },
   "pending": {
@@ -85,6 +85,7 @@
     "nexu-io/opengame": "2026-12-22T20:31:49Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
     "the-shop/mitnc": "2026-12-23T20:01:57Z",
+    "tiann/idroid": "2026-12-24T20:02:41Z",
     "walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "wangzan101/mika": "2026-11-22T20:18:23Z",
     "wrong-nebula/sculta": "2026-12-19T20:00:46Z"
@@ -1267,6 +1268,27 @@
       "summary": "تعتزم السلطات في سنغافورة توجيه اتهامات جنائية لشركة Megaspeed تتعلق بالتعامل مع عوائد إجرامية ناتجة عن تهريب شرائح Nvidia إلى الصين. وتواجه الشركة أيضاً تحقيقات أمريكية بشأن انتهاك قوانين ضوابط التصدير وتورط مفترض في مخطط تهريب ضخم. وفي المقابل، خفضت وكالة S&P Global Ratings التصنيف الائتماني لشركة Nvidia بسبب مخاوف الحوكمة.",
       "timestamp": "2026-12-24T17:43:56Z",
       "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Sports Radio 800 KXIC"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-24",
+      "hashtags": [
+        "تكنولوجيا",
+        "برمجيات",
+        "تطبيقات_أندرويد"
+      ],
+      "headline": "تطبيق مفتوح المصدر لتشغيل نظام iOS على أجهزة Android بشكل مباشر",
+      "ig_media_id": "18040791638665874",
+      "permalink": "https://www.instagram.com/p/DhWA8pNGErg/",
+      "repo": "tiann/iDroid",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/tiann/iDroid"
+      ],
+      "summary": "يعمل iDroid على تشغيل أنظمة مثل iOS و macOS داخل تطبيق عادي على نظام Android. يستخدم المشروع برنامج ikernel ليحل محل نواة XNU، حيث تعمل البرامج مباشرة على معالجات arm64 دون الحاجة إلى root أو محاكاة للمجموعات المعالجية.",
+      "timestamp": "2026-12-24T20:02:41Z",
+      "title": "tiann/iDroid"
     }
   ],
   "seen_urls": {
@@ -1302,6 +1324,7 @@
     "https://github.com/nexu-io/opengame": "2026-12-22T20:31:49Z",
     "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/the-shop/mitnc": "2026-12-23T20:01:57Z",
+    "https://github.com/tiann/iDroid": "2026-12-24T20:02:41Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
     "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": "2026-11-25T12:07:22Z",
