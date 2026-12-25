@@ -57,7 +57,7 @@
     },
     "2026-12-25": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 4
+      "gemini-3.6-flash": 5
     }
   },
   "pending": {
@@ -80,6 +80,7 @@
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
+    "future-agi/omega": "2026-12-25T21:32:32Z",
     "gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "hkuds/game-anything": "2026-12-21T20:16:36Z",
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
@@ -1351,6 +1352,27 @@
       "source_urls": [],
       "timestamp": "2026-12-25T19:56:46Z",
       "title": "weekly 19–25 ديسمبر 2026"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-25",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "مصدر_مفتوح",
+        "تطوير_البرمجيات"
+      ],
+      "headline": "إطار عمل مفتوح المصدر لتطوير فرق وكلاء الذكاء الاصطناعي المستقلة",
+      "ig_media_id": "18121942190332422",
+      "permalink": "https://www.instagram.com/p/DhYwDo1Gvyy/",
+      "repo": "future-agi/omega",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/future-agi/omega"
+      ],
+      "summary": "يوفر مشروع Omega إطار عمل لبناء فرق من وكلاء الذكاء الاصطناعي تعمل باستمرار وتتحمل الأعطال. يعتمد الإطار على TypeScript ويدعم الاتصال من Python، مما يساعد على تنفيذ المهام المعقدة وإدارتها بذاتية كاملة.",
+      "timestamp": "2026-12-25T21:32:32Z",
+      "title": "future-agi/omega"
     }
   ],
   "seen_urls": {
@@ -1383,9 +1405,9 @@
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
     "https://github.com/HKUDS/Game-Anything": "2026-12-21T20:16:36Z",
     "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
+    "https://github.com/future-agi/omega": "2026-12-25T21:32:32Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "https://github.com/nexu-io/opengame": "2026-12-22T20:31:49Z",
-    "https://github.com/storytold/craft-anything": "2026-11-25T20:25:31Z",
     "https://github.com/the-shop/mitnc": "2026-12-23T20:01:57Z",
     "https://github.com/tiann/iDroid": "2026-12-24T20:02:41Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
