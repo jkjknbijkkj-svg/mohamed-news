@@ -56,7 +56,8 @@
       "gemini-3.6-flash": 3
     },
     "2026-12-25": {
-      "gemini-3.6-flash": 2
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 4
     }
   },
   "pending": {
@@ -1313,6 +1314,32 @@
       "summary": "وجه البابا Leo XIV رسالة بمناسبة عيد الميلاد دعا فيها إلى صحوة الضمير العالمي والتأكيد على الكرامة الإنسانية. وأشار في خطابه Urbi et Orbi إلى المعاناة التي يواجهها الأطفال في عدة مناطق نزاع مثل أوكرانيا وغزة والسودان. كما سلط الضوء على التحديات المرتبطة بتقنيات AI وضرورة استعادة الوعي بمفهوم الإنسانية.",
       "timestamp": "2026-12-25T14:06:17Z",
       "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-25",
+      "hashtags": [
+        "هولندا",
+        "نظارات_ذكية",
+        "حماية_الخصوصية",
+        "أخبار_الشركات"
+      ],
+      "headline": "محكمة في هولندا تحظر بيع نظارات Meta الذكية بسبب مخاوف متعلقة بالخصوصية",
+      "ig_media_id": "18115136075310849",
+      "permalink": "https://www.instagram.com/p/DhYV88dGq_3/",
+      "slot": "s1800",
+      "source_name": "Engadget",
+      "source_urls": [
+        "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns",
+        "https://jamaica-gleaner.com/article/world-news/20261225/dutch-court-bans-sales-meta-smart-glasses-netherlands-over-privacy",
+        "https://kcci.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483",
+        "http://sitkasentinel.com/stories/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns,195425",
+        "https://klkntv.com/i/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+      ],
+      "style": "collage",
+      "summary": "أصدرت محكمة في هولندا حكماً يلزم شركة Meta بوقف بيع نظاراتها الذكية داخل البلاد بشكل فوري نتيجة مخاوف تتعلق بالخصوصية. كما حظرت المحكمة على الشركة تخزين تسجيلات السكان أو استخدام تلك المقاطع لتدريب نماذج AI الخاصة بها. وتواجه الشركة غرامات مالية يومية في حال عدم التقيُّد بالحكم، بينما أكدت Meta نيتها استئناف القرار.",
+      "timestamp": "2026-12-25T17:44:29Z",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
     }
   ],
   "seen_urls": {
@@ -1324,6 +1351,7 @@
     "http://newzealandstar.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "http://oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
+    "http://sitkasentinel.com/stories/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns,195425": "2026-12-25T17:44:29Z",
     "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-23T18:02:16Z",
@@ -1339,6 +1367,7 @@
     "https://coast931.com/news/030030-visa-holiday-sales-up-5-early-this-holiday-season-as-falling-gas-prices-give-americans-wiggle-room": "2026-12-23T14:00:37Z",
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16T07:49:10Z",
     "https://engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features": "2026-12-15T08:38:44Z",
+    "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns": "2026-12-25T17:44:29Z",
     "https://github.com/51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
     "https://github.com/HKUDS/Game-Anything": "2026-12-21T20:16:36Z",
@@ -1350,7 +1379,10 @@
     "https://github.com/tiann/iDroid": "2026-12-24T20:02:41Z",
     "https://github.com/walidboulanouar/freefall": "2026-12-16T20:17:51Z",
     "https://github.com/wrong-nebula/sculta": "2026-12-19T20:00:46Z",
+    "https://jamaica-gleaner.com/article/world-news/20261225/dutch-court-bans-sales-meta-smart-glasses-netherlands-over-privacy": "2026-12-25T17:44:29Z",
     "https://kbia.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts": "2026-12-12T08:26:25Z",
+    "https://kcci.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483": "2026-12-25T17:44:29Z",
+    "https://klkntv.com/i/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns": "2026-12-25T17:44:29Z",
     "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model": "2026-12-18T17:00:12Z",
     "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": "2026-12-18T13:03:53Z",
