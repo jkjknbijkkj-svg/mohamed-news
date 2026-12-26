@@ -34,10 +34,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-19": {
-      "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 3
-    },
     "2026-12-20": {
       "gemini-3.6-flash": 2
     },
@@ -58,6 +54,9 @@
     "2026-12-25": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 5
+    },
+    "2026-12-26": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -1373,19 +1372,48 @@
       "summary": "يوفر مشروع Omega إطار عمل لبناء فرق من وكلاء الذكاء الاصطناعي تعمل باستمرار وتتحمل الأعطال. يعتمد الإطار على TypeScript ويدعم الاتصال من Python، مما يساعد على تنفيذ المهام المعقدة وإدارتها بذاتية كاملة.",
       "timestamp": "2026-12-25T21:32:32Z",
       "title": "future-agi/omega"
+    },
+    {
+      "category": "ecommerce",
+      "date": "2026-12-26",
+      "hashtags": [
+        "التجارة_الإلكترونية",
+        "التضخم_في_أوروبا",
+        "مبيعات_التجزئة",
+        "التسوق_الرقمي"
+      ],
+      "headline": "ارتفاع التضخم في أوروبا يدفع المستهلكين للبحث عن التخفيضات والتسوق الرقمي",
+      "ig_media_id": "18028990217943675",
+      "permalink": "https://www.instagram.com/p/DhafLy4GrgX/",
+      "slot": "s1230",
+      "source_name": "japanherald.com",
+      "source_urls": [
+        "http://afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+        "http://zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+        "http://japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+        "http://irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe"
+      ],
+      "style": "sky",
+      "summary": "تسبب ارتفاع أسعار الطاقة والتضخم في أوروبا بتغيير أولويات الإنفاق لدى العائلات خلال موسم العطلات. وأوضحت البيانات تحول الكثير من المستهلكين نحو البحث عن التخفيضات والتسوق عبر الإنترنت. كما أسهمت عروض Black Friday في تقديم مواعيد الشراء إلى شهر نوفمبر للتكيف مع ارتفاع التكاليف.",
+      "timestamp": "2026-12-26T13:43:39Z",
+      "title": "Rising living costs weigh on holiday celebrations across Europe"
     }
   ],
   "seen_urls": {
+    "http://afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe": "2026-12-26T13:43:39Z",
     "http://austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://greekherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
+    "http://irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe": "2026-12-26T13:43:39Z",
     "http://israelherald.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
+    "http://japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe": "2026-12-26T13:43:39Z",
     "http://newzealandstar.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
     "http://oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation": "2026-12-14T07:00:18Z",
     "http://sitkasentinel.com/stories/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns,195425": "2026-12-25T17:44:29Z",
     "http://texasguardian.com/news/279506762/delhi-hc-full-bench-lays-down-wider-jurisdiction-rules-for-online-ip-infringement-suits-says-actual-online-sale-not-mandatory": "2026-12-17T13:20:42Z",
+    "http://zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe": "2026-12-26T13:43:39Z",
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-23T18:02:16Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
@@ -1431,10 +1459,7 @@
     "https://oskaloosa.com/news/national_news/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article_4884a0e0-e23f-5da5-80cd-f928d66c2695.html": "2026-12-25T14:06:17Z",
     "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling": "2026-12-24T17:43:56Z",
     "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": "2026-12-24T14:09:39Z",
-    "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26T08:10:11Z",
     "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": "2026-12-15T08:38:44Z",
-    "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls": "2026-11-26T12:06:39Z",
-    "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia": "2026-11-26T12:06:39Z",
     "https://theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": "2026-12-15T08:38:44Z",
     "https://unite.ai/apple-keeps-siri-recap-and-live-rewind-in-beta-as-27-3-updates-ship": "2026-12-15T08:38:44Z",
     "https://wfdd.org/politics-government/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration": "2026-12-20T12:36:02Z",
