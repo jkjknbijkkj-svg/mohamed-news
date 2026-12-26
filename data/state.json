@@ -56,7 +56,7 @@
       "gemini-3.6-flash": 5
     },
     "2026-12-26": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 3
     }
   },
   "pending": {
@@ -82,6 +82,7 @@
     "future-agi/omega": "2026-12-25T21:32:32Z",
     "gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "hkuds/game-anything": "2026-12-21T20:16:36Z",
+    "lymvista/deskdive": "2026-12-26T20:19:45Z",
     "mdiri-ai/soduwork": "2026-11-24T20:24:15Z",
     "nexu-io/opengame": "2026-12-22T20:31:49Z",
     "storytold/craft-anything": "2026-11-25T20:25:31Z",
@@ -1397,6 +1398,28 @@
       "summary": "تسبب ارتفاع أسعار الطاقة والتضخم في أوروبا بتغيير أولويات الإنفاق لدى العائلات خلال موسم العطلات. وأوضحت البيانات تحول الكثير من المستهلكين نحو البحث عن التخفيضات والتسوق عبر الإنترنت. كما أسهمت عروض Black Friday في تقديم مواعيد الشراء إلى شهر نوفمبر للتكيف مع ارتفاع التكاليف.",
       "timestamp": "2026-12-26T13:43:39Z",
       "title": "Rising living costs weigh on holiday celebrations across Europe"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-26",
+      "hashtags": [
+        "ذكاء_اصطناعي",
+        "برمجة",
+        "تطوير_البرمجيات",
+        "برمجيات_مفتوحة_المصدر"
+      ],
+      "headline": "أداة مفتوحة المصدر بلغة Rust للتحكم بنظام التشغيل عبر الذكاء الاصطناعي",
+      "ig_media_id": "17906781333610970",
+      "permalink": "https://www.instagram.com/p/DhbMfQyIFOE/",
+      "repo": "lymvista/DeskDive",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/lymvista/DeskDive"
+      ],
+      "summary": "يتيح مشروع DeskDive ربط نماذج الذكاء الاصطناعي ووكلاء البرمجة بنظام التشغيل على Linux وmacOS وWindows. يعمل المشروع عبر ملف تنفيذي بحجم يقل عن 25 MiB دون الحاجة لإطار Electron. كما يتضمن ميزات أمان تتوقف مؤقتا عند تحريك الفأرة أو الضغط على لوحة المفاتيح.",
+      "timestamp": "2026-12-26T20:19:45Z",
+      "title": "lymvista/DeskDive"
     }
   ],
   "seen_urls": {
@@ -1421,7 +1444,6 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10T07:00:10Z",
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "2026-12-18T17:00:12Z",
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": "2026-12-17T17:17:47Z",
-    "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-26T17:32:10Z",
     "https://bostonherald.com/2026/12/22/holiday-retail-sales": "2026-12-23T14:00:37Z",
     "https://clickorlando.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity": "2026-12-25T14:06:17Z",
     "https://cnet.com/tech/apple-siri-recap-live-rewind-delay": "2026-12-15T08:38:44Z",
@@ -1435,6 +1457,7 @@
     "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "https://github.com/future-agi/omega": "2026-12-25T21:32:32Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
+    "https://github.com/lymvista/DeskDive": "2026-12-26T20:19:45Z",
     "https://github.com/nexu-io/opengame": "2026-12-22T20:31:49Z",
     "https://github.com/the-shop/mitnc": "2026-12-23T20:01:57Z",
     "https://github.com/tiann/iDroid": "2026-12-24T20:02:41Z",
