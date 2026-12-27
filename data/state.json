@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "insights": [
     {
       "date": "2026-11-15",
@@ -37,7 +37,12 @@
       "posts_measured": 0
     }
   ],
-  "last_failure": null,
+  "last_failure": {
+    "count": 1,
+    "message": "PublishError: HTTP 400 code=10 sub=None: (#10) Requires instagram_content_publish permission to manage the object",
+    "stage": "publish",
+    "time": "2026-12-27T20:54:26Z"
+  },
   "llm_usage": {
     "2026-12-21": {
       "gemini-3.7-flash": 1
@@ -62,7 +67,7 @@
     },
     "2026-12-27": {
       "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 4,
+      "gemini-3.6-flash": 5,
       "gemini-3.7-flash": 1
     }
   },
