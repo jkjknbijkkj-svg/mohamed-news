@@ -63,7 +63,7 @@
       "gemini-3.7-flash": 1
     },
     "2026-12-28": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 3
     }
   },
   "pending": {
@@ -83,6 +83,7 @@
   "posted_repos": {
     "51bodila/all-uncensored-ai": "2026-12-18T20:51:38Z",
     "alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
+    "anomalyco/blood": "2026-12-28T21:29:27Z",
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
@@ -1494,6 +1495,28 @@
       "summary": "أوضحت AWS أن نماذج التأسيس في منصة Amazon Bedrock تمر بثلاث مراحل رئيسية هي Active وLegacy وEnd-of-Life. وتختلف تواريخ إنهاء الخدمة بناءً على كل Region، مما يستدعي متابعة التحديثات لتجنب توقف التطبيقات. وتوصي الشركة بإدماج إدارة دورة حياة النماذج ضمن عمليات البنية التحتية الدورية بدلاً من الانتظار لحين إيقافها.",
       "timestamp": "2026-12-28T17:00:08Z",
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-28",
+      "hashtags": [
+        "برمجة",
+        "لغات_البرمجة",
+        "تطوير_البرمجيات",
+        "تقنية"
+      ],
+      "headline": "Blood لغة برمجة عامة الغرض تترجم إلى كود أصلي و WebAssembly",
+      "ig_media_id": "18113588071951531",
+      "permalink": "https://www.instagram.com/p/DhgeFWaPXM0/",
+      "repo": "anomalyco/blood",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/anomalyco/blood"
+      ],
+      "summary": "تعد Blood لغة برمجة مفتوحة المصدر تترجم التعليمات إلى كود أصلي و WebAssembly. تفحص اللغة أمان الذاكرة أثناء وقت التجميع دون الحاجة إلى جامع القمامة. تتضمن المستودعات مكتبات مدمجة لدعم واجهات المستخدم وقواعد البيانات والشبكات.",
+      "timestamp": "2026-12-28T21:29:27Z",
+      "title": "anomalyco/blood"
     }
   ],
   "seen_urls": {
@@ -1531,6 +1554,7 @@
     "https://github.com/EL4CTEO/fast-anything": "2026-12-13T22:11:40Z",
     "https://github.com/HKUDS/Game-Anything": "2026-12-21T20:16:36Z",
     "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
+    "https://github.com/anomalyco/blood": "2026-12-28T21:29:27Z",
     "https://github.com/future-agi/omega": "2026-12-25T21:32:32Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "https://github.com/lymvista/DeskDive": "2026-12-26T20:19:45Z",
