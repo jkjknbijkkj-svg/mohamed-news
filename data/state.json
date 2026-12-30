@@ -39,9 +39,6 @@
   ],
   "last_failure": null,
   "llm_usage": {
-    "2026-12-23": {
-      "gemini-3.6-flash": 4
-    },
     "2026-12-24": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 3
@@ -63,6 +60,10 @@
     },
     "2026-12-29": {
       "gemini-3.6-flash": 2
+    },
+    "2026-12-30": {
+      "gemini-3.1-flash-image": 6,
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -1560,6 +1561,28 @@
       "summary": "يعمل TailRemote كمضيف بحجم نحو 0.5 ميجابايت على أنظمة macOS و Windows و Linux. يتيح البث المباشر بين الأجهزة بتقنية WebRTC وبترميز HEVC محلياً بسرعة تصل إلى 120 إطاراً في الثانية. يمكن عرض الشاشة مباشرة من أي متصفح دون الحاجة لتطبيق عرض خارجي.",
       "timestamp": "2026-12-29T21:55:40Z",
       "title": "LewisOrton/tailremote"
+    },
+    {
+      "category": "companies",
+      "date": "2026-12-30",
+      "hashtags": [
+        "دروب_بوكس",
+        "أخبار_الشركات",
+        "تكنولوجيا",
+        "الذكاء_الاصطناعي"
+      ],
+      "headline": "شركة Dropbox تستخدم أدوات AWS Quick لأتمتة وتسهيل عمليات إطلاق المنتجات",
+      "ig_media_id": "18114182417189708",
+      "permalink": "https://www.instagram.com/p/DhlTCWOh49H/",
+      "slot": "s1800",
+      "source_name": "AWS",
+      "source_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick"
+      ],
+      "style": "collage",
+      "summary": "أعلنت شركة Dropbox عن استخدام منصة AWS Quick لبناء منصة LRCOP لتنسيق محتوى إطلاق المنتجات. وتساعد هذه المنصة في أتمتة جمع البيانات من أكثر من 20 نظاماً مختلفاً مثل JIRA وFigma وSlack. ويسهم النظام الجديد في تحويل العمليات اليدوية التي كانت تستغرق أياماً إلى مسار آلي ينشئ الوثائق خلال دقائق. وتتضمن العملية مراجعة بشرية نهائية قبل نشر المحتوى.",
+      "timestamp": "2026-12-30T18:29:06Z",
+      "title": "Dropbox transforms product launch process with AWS Quick"
     }
   ],
   "seen_urls": {
@@ -1580,6 +1603,7 @@
     "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11T08:14:36Z",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-23T18:02:16Z",
     "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "2026-12-28T17:00:08Z",
+    "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": "2026-12-30T18:29:06Z",
     "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08T07:00:09Z",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T07:49:10Z",
     "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": "2026-12-29T18:49:28Z",
