@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "insights": [
     {
       "date": "2026-11-15",
@@ -37,7 +37,12 @@
       "posts_measured": 0
     }
   ],
-  "last_failure": null,
+  "last_failure": {
+    "count": 1,
+    "message": "PublishError: HTTP 400 code=24 sub=2207006: The requested resource does not exist",
+    "stage": "publish",
+    "time": "2026-12-31T18:39:47Z"
+  },
   "llm_usage": {
     "2026-12-24": {
       "gemini-3.1-flash-image": 6,
@@ -64,6 +69,9 @@
     "2026-12-30": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 1
+    },
+    "2026-12-31": {
+      "gemini-3.6-flash": 1
     }
   },
   "pending": {
@@ -78,6 +86,10 @@
     "2026-11-27|s1230": {
       "created_at": "2026-11-27T12:00:23Z",
       "creation_id": "18117351673982656"
+    },
+    "2026-12-31|s1800": {
+      "created_at": "2026-12-31T18:39:46Z",
+      "creation_id": "18125051116982656"
     }
   },
   "posted_repos": {
