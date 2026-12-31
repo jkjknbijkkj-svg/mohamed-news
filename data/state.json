@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "insights": [
     {
       "date": "2026-11-15",
@@ -37,17 +37,8 @@
       "posts_measured": 0
     }
   ],
-  "last_failure": {
-    "count": 1,
-    "message": "PublishError: HTTP 400 code=24 sub=2207006: The requested resource does not exist",
-    "stage": "publish",
-    "time": "2026-12-31T18:39:47Z"
-  },
+  "last_failure": null,
   "llm_usage": {
-    "2026-12-24": {
-      "gemini-3.1-flash-image": 6,
-      "gemini-3.6-flash": 3
-    },
     "2026-12-25": {
       "gemini-3.1-flash-image": 6,
       "gemini-3.6-flash": 5
@@ -71,7 +62,7 @@
       "gemini-3.6-flash": 1
     },
     "2026-12-31": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -99,6 +90,7 @@
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
+    "fursonek/smooth": "2026-12-31T21:09:20Z",
     "future-agi/omega": "2026-12-25T21:32:32Z",
     "gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "hkuds/game-anything": "2026-12-21T20:16:36Z",
@@ -1595,6 +1587,27 @@
       "summary": "أعلنت شركة Dropbox عن استخدام منصة AWS Quick لبناء منصة LRCOP لتنسيق محتوى إطلاق المنتجات. وتساعد هذه المنصة في أتمتة جمع البيانات من أكثر من 20 نظاماً مختلفاً مثل JIRA وFigma وSlack. ويسهم النظام الجديد في تحويل العمليات اليدوية التي كانت تستغرق أياماً إلى مسار آلي ينشئ الوثائق خلال دقائق. وتتضمن العملية مراجعة بشرية نهائية قبل نشر المحتوى.",
       "timestamp": "2026-12-30T18:29:06Z",
       "title": "Dropbox transforms product launch process with AWS Quick"
+    },
+    {
+      "category": "github",
+      "date": "2026-12-31",
+      "hashtags": [
+        "برمجة",
+        "تقنية",
+        "تطوير_البرمجيات"
+      ],
+      "headline": "تطبيق مصمم لنظام Windows 11 يحل محل شريط المهام وقائمة Start",
+      "ig_media_id": "18144876451647254",
+      "permalink": "https://www.instagram.com/p/DhoKLRCtUft/",
+      "repo": "fursonek/smooth",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/fursonek/smooth"
+      ],
+      "summary": "يقدم تطبيق Smooth واجهة بديلة لنظام Windows 11 تشمل شريط مهام عائم وقائمة Start وشاشة التبديل Alt+Tab والإعدادات السريعة. تم كتابة البرنامج بلغة Rust دون الحاجة إلى محرك متصفح أو حساب مستخدم. يوفر التطبيق أدوات لإدارة الحافظة والتقاط الشاشات ومتابعة الأداء.",
+      "timestamp": "2026-12-31T21:09:20Z",
+      "title": "fursonek/smooth"
     }
   ],
   "seen_urls": {
@@ -1636,6 +1649,7 @@
     "https://github.com/LewisOrton/tailremote": "2026-12-29T21:55:40Z",
     "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "https://github.com/anomalyco/blood": "2026-12-28T21:29:27Z",
+    "https://github.com/fursonek/smooth": "2026-12-31T21:09:20Z",
     "https://github.com/future-agi/omega": "2026-12-25T21:32:32Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
     "https://github.com/lymvista/DeskDive": "2026-12-26T20:19:45Z",
