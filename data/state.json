@@ -61,7 +61,7 @@
       "gemini-3.6-flash": 2
     },
     "2027-01-01": {
-      "gemini-3.6-flash": 1
+      "gemini-3.6-flash": 2
     }
   },
   "pending": {
@@ -87,6 +87,7 @@
     "alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "anomalyco/blood": "2026-12-28T21:29:27Z",
     "ccch1mneyyy/dsh-go": "2026-11-23T20:27:40Z",
+    "context-dot-dev/blood-browser": "2027-01-01T21:45:07Z",
     "el4cteo/fast-anything": "2026-12-13T22:11:40Z",
     "erkamyaman/rust-anything": "2026-11-21T20:15:03Z",
     "fursonek/smooth": "2026-12-31T21:09:20Z",
@@ -1630,6 +1631,28 @@
       "summary": "طُرحت شركة SpaceX للاكتتاب العام في يونيو، بينما تبعتها شركة Anthropic بطرح أكبر في نوفمبر. وأظهرت البيانات المالية ارتفاعًا في قيمة أسهم Anthropic مقارنة بسعر إغلاق يومها الأول، في حين سجلت أسهم SpaceX تراجعًا عن مستوياتها الأولى. وتواصل شركات التكنولوجيا الكبرى التأثير بشكل مباشر على حركة الأسواق المالية.",
       "timestamp": "2027-01-01T18:54:55Z",
       "title": "Another year , another weird economy . Let unpack . – The Virginian - Pilot"
+    },
+    {
+      "category": "github",
+      "date": "2027-01-01",
+      "hashtags": [
+        "تطوير_البرمجيات",
+        "أتمتة_المواقع",
+        "كشط_البيانات",
+        "برمجة"
+      ],
+      "headline": "متصفح Blood Browser مفتوح المصدر ومخصص لعمليات الكشط والأتمتة بحجم صغير",
+      "ig_media_id": "18072767717797697",
+      "permalink": "https://www.instagram.com/p/DhqzD2KFGuk/",
+      "repo": "context-dot-dev/blood-browser",
+      "slot": "s2100",
+      "source_name": "GitHub",
+      "source_urls": [
+        "https://github.com/context-dot-dev/blood-browser"
+      ],
+      "summary": "يوفر Blood Browser متصفحاً مستقلاً بحجم 26 ميغابايت تم تطويره بلغة Blood دون الاعتماد على Chromium. يتيح المشروع تشغيل مقاطع JavaScript واستخراج البيانات والتقاط صور للصفحات. كما يتضمن خادم MCP مدمجاً للتوافق مع أدوات الذكاء الاصطناعي.",
+      "timestamp": "2027-01-01T21:45:07Z",
+      "title": "context-dot-dev/blood-browser"
     }
   ],
   "seen_urls": {
@@ -1672,6 +1695,7 @@
     "https://github.com/LewisOrton/tailremote": "2026-12-29T21:55:40Z",
     "https://github.com/alesha-pro/llm.asm": "2026-12-20T20:19:34Z",
     "https://github.com/anomalyco/blood": "2026-12-28T21:29:27Z",
+    "https://github.com/context-dot-dev/blood-browser": "2027-01-01T21:45:07Z",
     "https://github.com/fursonek/smooth": "2026-12-31T21:09:20Z",
     "https://github.com/future-agi/omega": "2026-12-25T21:32:32Z",
     "https://github.com/gary23w/f-ck_data_brokers": "2026-12-17T20:45:08Z",
